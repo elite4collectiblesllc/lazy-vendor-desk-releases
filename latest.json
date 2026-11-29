@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.31.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.31.0/lvd-web-0.31.0.zip",
-      "sha256": "4cfd29bcfb18571d9714efbfea1c6db4ef40c058ff634ad582a6c63c45cf01ea",
+      "version": "0.31.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.31.1/lvd-web-0.31.1.zip",
+      "sha256": "6ba8f37811065d5bd2e422c1a5776b98998dda61949a983dec426b289e493c75",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "The Android app is now signed with Elite 4 Collectibles' own key. Android phones reinstall once (the app shows how, about 2 minutes); your shop's data stays in the cloud.",
-      "date": "2026-11-26"
+      "notes": "Fill In From a Note on the desktop's Process Buy/Sell/Trade: type or say (Windows+H) what was agreed, check what it fills in, then Fill In (with Undo). The phone's Settings shows this month's notes next to the card scans.",
+      "date": "2026-11-29"
     },
     "ios": {
       "version": "0.19.1",
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.28.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.28.0/Elite-4-Lazy-Vendor-Desk-2.28.0.exe",
-    "sha256": "30e6846b88b8cc52570264592ac89c6635572af8d6bcb3104030e36d92dbf241",
-    "size": 111862298,
-    "notes": "Faster and lighter on the cloud: each phone and computer now downloads only what changed since it was last open, instead of the whole shop every time. New: Refresh Everything (desktop: Settings → Phones & Cloud; phone: Settings → Shop) downloads it all again if anything ever looks out of date.",
-    "date": "2026-11-24"
+    "version": "2.29.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.29.0/Elite-4-Lazy-Vendor-Desk-2.29.0.exe",
+    "sha256": "ecae778bc6f3b9d5a3a137f90ed656960c08546631afaceef07cc34cb3b45265",
+    "size": 111868902,
+    "notes": "Fill In From a Note on the desktop's Process Buy/Sell/Trade: type or say (Windows+H) what was agreed, check what it fills in, then Fill In (with Undo). The phone's Settings shows this month's notes next to the card scans.",
+    "date": "2026-11-29"
   }
 }
