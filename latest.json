@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.33.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.33.0/lvd-web-0.33.0.zip",
-      "sha256": "6da39b41b11309052a06a07a003cb40f16a17c431e0165e62a0a5f5404cd306d",
+      "version": "0.34.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.34.0/lvd-web-0.34.0.zip",
+      "sha256": "97d4822ae5e65dc71d06801ecdd16f413844f001ed0873296eaff438fb5c1ed6",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Park and Hand Off: Park for Later sets a trade aside on the shop's Parked list, with a name if you like, and clears the screen for the next customer. The list is the same on every phone and computer: Open picks the trade up where it was left, on any of them. On the desktop, Alt+P parks.",
+      "notes": "Show Customer: a screen to turn toward the customer, with what they're trading in and their return (never your cost basis or notes); on the computer it's its own window. A button that gives line 1's Con/Grade/Sealed to the lines without one, and Con/Grade/Sealed in Scan Cards on the phone. A warning when a Certification # is already in the Inventory Manager or on another line.",
       "date": "2026-11-29"
     },
     "ios": {
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.31.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.31.0/Elite-4-Lazy-Vendor-Desk-2.31.0.exe",
-    "sha256": "e904005ed88af2c7e0e562f915be95169525972165055ee8dabb687c836beaee",
-    "size": 111874585,
-    "notes": "Park and Hand Off: Park for Later sets a trade aside on the shop's Parked list, with a name if you like, and clears the screen for the next customer. The list is the same on every phone and computer: Open picks the trade up where it was left, on any of them. On the desktop, Alt+P parks.",
+    "version": "2.32.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.32.0/Elite-4-Lazy-Vendor-Desk-2.32.0.exe",
+    "sha256": "1f1c77d9b67dacee1f5c27ed2f952e7a9bfe5dbbfab5c803ba4ceacf03c149e3",
+    "size": 111882692,
+    "notes": "Show Customer: a screen to turn toward the customer, with what they're trading in and their return (never your cost basis or notes); on the computer it's its own window. A button that gives line 1's Con/Grade/Sealed to the lines without one, and Con/Grade/Sealed in Scan Cards on the phone. A warning when a Certification # is already in the Inventory Manager or on another line.",
     "date": "2026-11-29"
   }
 }
