@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.34.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.34.0/lvd-web-0.34.0.zip",
-      "sha256": "97d4822ae5e65dc71d06801ecdd16f413844f001ed0873296eaff438fb5c1ed6",
+      "version": "0.35.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.35.0/lvd-web-0.35.0.zip",
+      "sha256": "c13ec92345bb32f06e4b3d0f75251237364a89a73afeaec178d6c803fbd04cba",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Show Customer: a screen to turn toward the customer, with what they're trading in and their return (never your cost basis or notes); on the computer it's its own window. A button that gives line 1's Con/Grade/Sealed to the lines without one, and Con/Grade/Sealed in Scan Cards on the phone. A warning when a Certification # is already in the Inventory Manager or on another line.",
+      "notes": "Price Check on the phone: the barcode button in the top bar shows an item's price (its Last Comp and how old it is), how many are in stock, and its cost when you tap Show Cost. A tidier top bar on the phone and computer: the E4C/LVD badge and just your business name.",
       "date": "2026-11-29"
     },
     "ios": {
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.32.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.32.0/Elite-4-Lazy-Vendor-Desk-2.32.0.exe",
-    "sha256": "1f1c77d9b67dacee1f5c27ed2f952e7a9bfe5dbbfab5c803ba4ceacf03c149e3",
-    "size": 111882692,
-    "notes": "Show Customer: a screen to turn toward the customer, with what they're trading in and their return (never your cost basis or notes); on the computer it's its own window. A button that gives line 1's Con/Grade/Sealed to the lines without one, and Con/Grade/Sealed in Scan Cards on the phone. A warning when a Certification # is already in the Inventory Manager or on another line.",
+    "version": "2.33.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.33.0/Elite-4-Lazy-Vendor-Desk-2.33.0.exe",
+    "sha256": "6bb9cb9b2f46b3cb0681d88e030cc4280b574ef987e49501468bba7601695258",
+    "size": 111877327,
+    "notes": "Price Check on the phone: the barcode button in the top bar shows an item's price (its Last Comp and how old it is), how many are in stock, and its cost when you tap Show Cost. A tidier top bar on the phone and computer: the E4C/LVD badge and just your business name.",
     "date": "2026-11-29"
   }
 }
