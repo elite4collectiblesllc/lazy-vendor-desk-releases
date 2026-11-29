@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.31.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.31.1/lvd-web-0.31.1.zip",
-      "sha256": "6ba8f37811065d5bd2e422c1a5776b98998dda61949a983dec426b289e493c75",
+      "version": "0.32.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.32.0/lvd-web-0.32.0.zip",
+      "sha256": "ed338057fc1b67e9fa07f1ce7e4b272ad629f3a2e0f103ed934eb40d4e9f4dde",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Fill In From a Note on the desktop's Process Buy/Sell/Trade: type or say (Windows+H) what was agreed, check what it fills in, then Fill In (with Undo). The phone's Settings shows this month's notes next to the card scans.",
+      "notes": "Faster trades at the booth: on the phone, Scan Cards and Scan Slab open the camera at once, Add & Scan More takes a stack of slabs one photo after another, and Last used fills Location Acquired in one tap. On the desktop, Alt+1, Alt+2, Alt+3, Alt+L and Alt+N jump to each step, and Last used is there too.",
       "date": "2026-11-29"
     },
     "ios": {
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.29.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.29.0/Elite-4-Lazy-Vendor-Desk-2.29.0.exe",
-    "sha256": "ecae778bc6f3b9d5a3a137f90ed656960c08546631afaceef07cc34cb3b45265",
-    "size": 111868902,
-    "notes": "Fill In From a Note on the desktop's Process Buy/Sell/Trade: type or say (Windows+H) what was agreed, check what it fills in, then Fill In (with Undo). The phone's Settings shows this month's notes next to the card scans.",
+    "version": "2.30.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.30.0/Elite-4-Lazy-Vendor-Desk-2.30.0.exe",
+    "sha256": "5dcd28a563df62e97d56ff07f82f938335d6401935cb5b0a99dd0a70cff033dd",
+    "size": 111873952,
+    "notes": "Faster trades at the booth: on the phone, Scan Cards and Scan Slab open the camera at once, Add & Scan More takes a stack of slabs one photo after another, and Last used fills Location Acquired in one tap. On the desktop, Alt+1, Alt+2, Alt+3, Alt+L and Alt+N jump to each step, and Last used is there too.",
     "date": "2026-11-29"
   }
 }
