@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.35.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.35.0/lvd-web-0.35.0.zip",
-      "sha256": "c13ec92345bb32f06e4b3d0f75251237364a89a73afeaec178d6c803fbd04cba",
+      "version": "0.36.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.36.0/lvd-web-0.36.0.zip",
+      "sha256": "f9bd2cff10eb0d164dd0693964f4c297ed5a7837be83be70eb3ea22d969c94ba",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Price Check on the phone: the barcode button in the top bar shows an item's price (its Last Comp and how old it is), how many are in stock, and its cost when you tap Show Cost. A tidier top bar on the phone and computer: the E4C/LVD badge and just your business name.",
-      "date": "2026-11-29"
+      "notes": "Decks in the Deckbox: Save Deck puts your list away so you can open another or start a new one, and several people can each work in their own deck at once. Park for Later is now Sticky Note. Accounting has Last 3 days, for a show weekend. Shorter names: Add From Photo, Fill With Note, Save Comps, and Buy in History.",
+      "date": "2026-11-30"
     },
     "ios": {
       "version": "0.19.1",
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.33.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.33.0/Elite-4-Lazy-Vendor-Desk-2.33.0.exe",
-    "sha256": "6bb9cb9b2f46b3cb0681d88e030cc4280b574ef987e49501468bba7601695258",
-    "size": 111877327,
-    "notes": "Price Check on the phone: the barcode button in the top bar shows an item's price (its Last Comp and how old it is), how many are in stock, and its cost when you tap Show Cost. A tidier top bar on the phone and computer: the E4C/LVD badge and just your business name.",
-    "date": "2026-11-29"
+    "version": "2.34.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.34.0/Elite-4-Lazy-Vendor-Desk-2.34.0.exe",
+    "sha256": "74f6a46f82524832c6927146c2c8acbfcf473efef8a3754ab0b0963b1076a5de",
+    "size": 111884588,
+    "notes": "Decks in the Deckbox: Save Deck puts your list away so you can open another or start a new one, and several people can each work in their own deck at once. Park for Later is now Sticky Note. Accounting has Last 3 days, for a show weekend. Shorter names: Add From Photo, Fill With Note, Save Comps, and Buy in History.",
+    "date": "2026-11-30"
   }
 }
