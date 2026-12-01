@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.36.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.36.0/lvd-web-0.36.0.zip",
-      "sha256": "f9bd2cff10eb0d164dd0693964f4c297ed5a7837be83be70eb3ea22d969c94ba",
+      "version": "0.37.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.37.0/lvd-web-0.37.0.zip",
+      "sha256": "27bf92ccf76d00f9d38c2849da85a0fd8d6f98aae3805b591497a9da92105fc7",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Decks in the Deckbox: Save Deck puts your list away so you can open another or start a new one, and several people can each work in their own deck at once. Park for Later is now Sticky Note. Accounting has Last 3 days, for a show weekend. Shorter names: Add From Photo, Fill With Note, Save Comps, and Buy in History.",
-      "date": "2026-11-30"
+      "notes": "Deckbox: a card that's on another deck too now has a small tag under its name, like \"Also in Saturday\" (\"Also in 3 decks\": point at it or tap it for the names). It helps two people not comp the same card twice or print two price tags for it.",
+      "date": "2026-12-01"
     },
     "ios": {
       "version": "0.19.1",
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.34.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.34.0/Elite-4-Lazy-Vendor-Desk-2.34.0.exe",
-    "sha256": "74f6a46f82524832c6927146c2c8acbfcf473efef8a3754ab0b0963b1076a5de",
-    "size": 111884588,
-    "notes": "Decks in the Deckbox: Save Deck puts your list away so you can open another or start a new one, and several people can each work in their own deck at once. Park for Later is now Sticky Note. Accounting has Last 3 days, for a show weekend. Shorter names: Add From Photo, Fill With Note, Save Comps, and Buy in History.",
-    "date": "2026-11-30"
+    "version": "2.35.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.35.0/Elite-4-Lazy-Vendor-Desk-2.35.0.exe",
+    "sha256": "423fa2c3c0ecd568800d1a8a589dbb20ddbcd9eb003f8309673a5104be6f15b3",
+    "size": 111882514,
+    "notes": "Deckbox: a card that's on another deck too now has a small tag under its name, like \"Also in Saturday\" (\"Also in 3 decks\": point at it or tap it for the names). It helps two people not comp the same card twice or print two price tags for it.",
+    "date": "2026-12-01"
   }
 }
