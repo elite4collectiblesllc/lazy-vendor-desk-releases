@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.38.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.38.0/lvd-web-0.38.0.zip",
-      "sha256": "92872b399940f45eb65be1d4577cc21ad32bc9f3f29eb2250f3eb09a6f3105aa",
+      "version": "0.39.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.39.0/lvd-web-0.39.0.zip",
+      "sha256": "183ccc7ebe9d1a58aa31117797c9fc159174a43749fc06a4ff918ba04e5bfb17",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "A new look that's easier on the eyes: each section's title is on a black band like the top bar, the page behind the sections is a darker gray, and buttons are gray instead of white on white. Dark Mode gets the same.",
+      "notes": "Buttons now sit in even rows that fill each section, the same on every phone, Android and iPhone: Scan Cards and Scan Slab side by side, Sticky Note and Clear side by side, and the Inventory filters in neat columns.",
       "date": "2026-12-02"
     },
     "ios": {
