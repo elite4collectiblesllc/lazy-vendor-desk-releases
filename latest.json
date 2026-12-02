@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.39.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.39.0/lvd-web-0.39.0.zip",
-      "sha256": "183ccc7ebe9d1a58aa31117797c9fc159174a43749fc06a4ff918ba04e5bfb17",
+      "version": "0.40.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.40.0/lvd-web-0.40.0.zip",
+      "sha256": "631821746639711810be83169d8fb6388707e439a208546b96c0f048c3848048",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Buttons now sit in even rows that fill each section, the same on every phone, Android and iPhone: Scan Cards and Scan Slab side by side, Sticky Note and Clear side by side, and the Inventory filters in neat columns.",
+      "notes": "Settings, cleaned up: each section is its own card, cards in a row are the same height, and buttons sit in even rows along the bottom. Theme and Updates are at the bottom. The phone's Settings buttons are in even rows too.",
       "date": "2026-12-02"
     },
     "ios": {
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.36.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.36.0/Elite-4-Lazy-Vendor-Desk-2.36.0.exe",
-    "sha256": "9498e2f370faad8ea3e7aa647106a289cf994dda9407d4b108735ab85f9298ce",
-    "size": 111884629,
-    "notes": "A new look that's easier on the eyes: each section's title is on a black band like the top bar, the page behind the sections is a darker gray, and buttons are gray instead of white on white. Dark Mode gets the same.",
+    "version": "2.37.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.37.0/Elite-4-Lazy-Vendor-Desk-2.37.0.exe",
+    "sha256": "844c61368ec2df70de46b7eed41e9ea70cdfda1b14919dd14d6467c711dba850",
+    "size": 111885181,
+    "notes": "Settings, cleaned up: each section is its own card, cards in a row are the same height, and buttons sit in even rows along the bottom. Theme and Updates are at the bottom. The phone's Settings buttons are in even rows too.",
     "date": "2026-12-02"
   }
 }
