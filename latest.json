@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.37.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.37.0/lvd-web-0.37.0.zip",
-      "sha256": "27bf92ccf76d00f9d38c2849da85a0fd8d6f98aae3805b591497a9da92105fc7",
+      "version": "0.38.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.38.0/lvd-web-0.38.0.zip",
+      "sha256": "92872b399940f45eb65be1d4577cc21ad32bc9f3f29eb2250f3eb09a6f3105aa",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Deckbox: a card that's on another deck too now has a small tag under its name, like \"Also in Saturday\" (\"Also in 3 decks\": point at it or tap it for the names). It helps two people not comp the same card twice or print two price tags for it.",
-      "date": "2026-12-01"
+      "notes": "A new look that's easier on the eyes: each section's title is on a black band like the top bar, the page behind the sections is a darker gray, and buttons are gray instead of white on white. Dark Mode gets the same.",
+      "date": "2026-12-02"
     },
     "ios": {
       "version": "0.19.1",
@@ -29,11 +29,11 @@
   },
   "minimum": {},
   "desktop": {
-    "version": "2.35.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.35.0/Elite-4-Lazy-Vendor-Desk-2.35.0.exe",
-    "sha256": "423fa2c3c0ecd568800d1a8a589dbb20ddbcd9eb003f8309673a5104be6f15b3",
-    "size": 111882514,
-    "notes": "Deckbox: a card that's on another deck too now has a small tag under its name, like \"Also in Saturday\" (\"Also in 3 decks\": point at it or tap it for the names). It helps two people not comp the same card twice or print two price tags for it.",
-    "date": "2026-12-01"
+    "version": "2.36.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.36.0/Elite-4-Lazy-Vendor-Desk-2.36.0.exe",
+    "sha256": "9498e2f370faad8ea3e7aa647106a289cf994dda9407d4b108735ab85f9298ce",
+    "size": 111884629,
+    "notes": "A new look that's easier on the eyes: each section's title is on a black band like the top bar, the page behind the sections is a darker gray, and buttons are gray instead of white on white. Dark Mode gets the same.",
+    "date": "2026-12-02"
   }
 }
