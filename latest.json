@@ -32,19 +32,19 @@
     "phone": "0.41.0"
   },
   "desktop": {
-    "version": "2.38.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.38.0/Elite-4-Lazy-Vendor-Desk-2.38.0.exe",
-    "sha256": "056c8052ede1811a39ae41a0a469b3e1c57a4de289fcbfba70deb2abeb0cb5e6",
-    "size": 111906110,
-    "notes": "New: E4C Back Room, the store's program, with a register for cash sales (8% sales tax, receipt printer and cash drawer). Register sales show their tax and payment in Transaction History and can't be edited (Delete still works). Every copy needs this update before it can save to the shop's cloud.",
+    "version": "2.38.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.38.1/Elite-4-Lazy-Vendor-Desk-2.38.1.exe",
+    "sha256": "e2a16f549f1ae7bd24c9b06a12228c33c24ad2951470d937250c0c9190625e6e",
+    "size": 111909360,
+    "notes": "Fixes for E4C Back Room at the store: the receipt now prints on the receipt printer's own paper size (it got stuck in the printer's queue), and Open Drawer now reaches the printer.",
     "date": "2026-12-03"
   },
   "store": {
-    "version": "2.38.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.38.0/E4C-Back-Room-2.38.0.exe",
-    "sha256": "1fbb8e1cf47092310e19f7b0339cd8594602017cfea54a8aa9b052ba7a15930d",
-    "size": 111844150,
-    "notes": "New: E4C Back Room, the store's program, with a register for cash sales (8% sales tax, receipt printer and cash drawer). Register sales show their tax and payment in Transaction History and can't be edited (Delete still works). Every copy needs this update before it can save to the shop's cloud.",
+    "version": "2.38.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.38.1/E4C-Back-Room-2.38.1.exe",
+    "sha256": "825cf54ed52907d2257ec20ad303f6584306e0969f0a63837da18cba00e8b4ac",
+    "size": 111844963,
+    "notes": "Fixes for E4C Back Room at the store: the receipt now prints on the receipt printer's own paper size (it got stuck in the printer's queue), and Open Drawer now reaches the printer.",
     "date": "2026-12-03"
   }
 }
