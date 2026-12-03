@@ -32,19 +32,19 @@
     "phone": "0.41.0"
   },
   "desktop": {
-    "version": "2.38.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.38.3/Elite-4-Lazy-Vendor-Desk-2.38.3.exe",
-    "sha256": "8d05727f2f9725aebd9ac7991f70be982392cbb63fa3cec8e79f3ea82133ae47",
-    "size": 111909907,
-    "notes": "Fix for E4C Back Room: receipts print through Windows again. The Straight to the printer choice from 2.38.2 is gone (on the store's Star printer it printed junk and kept opening the cash drawer).",
+    "version": "2.38.4",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.38.4/Elite-4-Lazy-Vendor-Desk-2.38.4.exe",
+    "sha256": "50856c68c0a6748910cf3634d89fc4b9273790b8d6d3fe0279b7a0e1bf29907f",
+    "size": 111913676,
+    "notes": "E4C Back Room: receipts print as a picture through Windows (Settings → Receipt → Print with). Windows, as a page is there as a backup.",
     "date": "2026-12-03"
   },
   "store": {
-    "version": "2.38.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.38.3/E4C-Back-Room-2.38.3.exe",
-    "sha256": "60fa135ad5ed57b9985f22f68deced9792f0576b98052d73a4de43497a0b85e8",
-    "size": 111852291,
-    "notes": "Fix for E4C Back Room: receipts print through Windows again. The Straight to the printer choice from 2.38.2 is gone (on the store's Star printer it printed junk and kept opening the cash drawer).",
+    "version": "2.38.4",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.38.4/E4C-Back-Room-2.38.4.exe",
+    "sha256": "f641eae799d8abc30251d289a169aa4e18e9c47b825aa5904b240319dbc6eab1",
+    "size": 111851127,
+    "notes": "E4C Back Room: receipts print as a picture through Windows (Settings → Receipt → Print with). Windows, as a page is there as a backup.",
     "date": "2026-12-03"
   }
 }
