@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.43.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.43.0/lvd-web-0.43.0.zip",
-      "sha256": "e4956c9a083f0adac83376728430ed7332c8c0f6d68b08a68e3043b868e9a34f",
+      "version": "0.44.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.44.0/lvd-web-0.44.0.zip",
+      "sha256": "54008ae6bfbd9dd499fff694e49cc1b6dd7453e520107982dc111462629375f1",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "E4C Back Room: trades are finished at the register. On [Process Buy/Sell/Trade], a trade at the shop where money changes hands has Send to Register: the register adds the tax (or pays out), takes the money and saves it. Trades Waiting on the register, Tax included for out-the-door deals, Pay Out by cash or app with the customer's signature on the card reader (or a paper store copy). A trade's receipt shows only what the customer received; no cashier on receipts. Phones: History shows trades finished at the register.",
+      "notes": "E4C Back Room: refunds (Refund on the register, or in Transaction History; a card refund goes back to the card, and the items can go back in stock), the cash drawer (Open the Drawer, Paid In / Out, Close Out Drawer with a count and a report), a Sticky Note button on a trade at the register (to finish it later), and a Shop button under Location Acquired. Fixed: the other computers show Send to Register as soon as Back Room is connected, and Transaction History's bottom line has small dots again. Phone: refunds show in History and Accounting.",
       "date": "2026-12-04"
     },
     "ios": {
@@ -28,23 +28,23 @@
     }
   },
   "minimum": {
-    "desktop": "2.42.0",
-    "phone": "0.42.0"
+    "desktop": "2.44.0",
+    "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.42.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.42.0/Elite-4-Lazy-Vendor-Desk-2.42.0.exe",
-    "sha256": "5b04bb0bf8467d72b2f34b49b805295a9f780709feb20facaa6ea7e317bf2164",
-    "size": 111955131,
-    "notes": "E4C Back Room: trades are finished at the register. On [Process Buy/Sell/Trade], a trade at the shop where money changes hands has Send to Register: the register adds the tax (or pays out), takes the money and saves it. Trades Waiting on the register, Tax included for out-the-door deals, Pay Out by cash or app with the customer's signature on the card reader (or a paper store copy). A trade's receipt shows only what the customer received; no cashier on receipts. Phones: History shows trades finished at the register.",
+    "version": "2.44.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.44.0/Elite-4-Lazy-Vendor-Desk-2.44.0.exe",
+    "sha256": "4c17cc1cb02a235d826c0a24e64cd419ed1f15bf0030289e58c9442a71e34368",
+    "size": 111971682,
+    "notes": "E4C Back Room: refunds (Refund on the register, or in Transaction History; a card refund goes back to the card, and the items can go back in stock), the cash drawer (Open the Drawer, Paid In / Out, Close Out Drawer with a count and a report), a Sticky Note button on a trade at the register (to finish it later), and a Shop button under Location Acquired. Fixed: the other computers show Send to Register as soon as Back Room is connected, and Transaction History's bottom line has small dots again. Phone: refunds show in History and Accounting.",
     "date": "2026-12-04"
   },
   "store": {
-    "version": "2.42.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.42.0/E4C-Back-Room-2.42.0.exe",
-    "sha256": "38655c4da0be3e56120ec63fd7b8d6a840e60d9546599e448aeb766cf23fca5d",
-    "size": 111894077,
-    "notes": "E4C Back Room: trades are finished at the register. On [Process Buy/Sell/Trade], a trade at the shop where money changes hands has Send to Register: the register adds the tax (or pays out), takes the money and saves it. Trades Waiting on the register, Tax included for out-the-door deals, Pay Out by cash or app with the customer's signature on the card reader (or a paper store copy). A trade's receipt shows only what the customer received; no cashier on receipts. Phones: History shows trades finished at the register.",
+    "version": "2.44.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.44.0/E4C-Back-Room-2.44.0.exe",
+    "sha256": "f65bad9fc30dcbe2e5b86f50fbe2d2390e784bf92d87e240f9c8b3416f29a8cf",
+    "size": 111913784,
+    "notes": "E4C Back Room: refunds (Refund on the register, or in Transaction History; a card refund goes back to the card, and the items can go back in stock), the cash drawer (Open the Drawer, Paid In / Out, Close Out Drawer with a count and a report), a Sticky Note button on a trade at the register (to finish it later), and a Shop button under Location Acquired. Fixed: the other computers show Send to Register as soon as Back Room is connected, and Transaction History's bottom line has small dots again. Phone: refunds show in History and Accounting.",
     "date": "2026-12-04"
   }
 }
