@@ -40,11 +40,11 @@
     "date": "2026-12-03"
   },
   "store": {
-    "version": "2.39.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.39.0/E4C-Back-Room-2.39.0.exe",
-    "sha256": "00618859e61c75aebe5d645cdb8a89f14e3936b05bd7aee06e15c3f9188011ee",
-    "size": 111858314,
-    "notes": "E4C Back Room: card payments in Stripe test mode (Settings → Card Reader, Card F9 on the register), and rounding every total to the nearest dollar (Settings → Shop → Rounding).",
-    "date": "2026-12-03"
+    "version": "2.40.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.40.0/E4C-Back-Room-2.40.0.exe",
+    "sha256": "0b8900a77138d46e384b804685f1eefe5f7a73cdb01684d39682407f179a9d06",
+    "size": 111875046,
+    "notes": "E4C Back Room: employees with PINs and a lock on the register (F12), manager approval for No Tax, big discounts and Settings, No Tax with a reason, Discount's Pays with tax (the out-the-door price), E-Trans (Venmo, Zelle, PayPal, Cash App) and Split Payment.",
+    "date": "2026-12-04"
   }
 }
