@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.42.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.42.0/lvd-web-0.42.0.zip",
-      "sha256": "1e09c8c1fd3ea2dcfeb69663dd6b8d0f179266e27d4b6e783ff79d2bf3a46f31",
+      "version": "0.43.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.43.0/lvd-web-0.43.0.zip",
+      "sha256": "e4956c9a083f0adac83376728430ed7332c8c0f6d68b08a68e3043b868e9a34f",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "New: Paid with. Record how each transaction was paid (Cash, Card, Zelle, Venmo, Cash App, PayPal or your own), or split it between methods. History shows it, Accounting totals it with the cash in the box, and Settings → Payment Methods sets the list. Phones need this update before they can save to the shop's cloud.",
+      "notes": "E4C Back Room: trades are finished at the register. On [Process Buy/Sell/Trade], a trade at the shop where money changes hands has Send to Register: the register adds the tax (or pays out), takes the money and saves it. Trades Waiting on the register, Tax included for out-the-door deals, Pay Out by cash or app with the customer's signature on the card reader (or a paper store copy). A trade's receipt shows only what the customer received; no cashier on receipts. Phones: History shows trades finished at the register.",
       "date": "2026-12-04"
     },
     "ios": {
@@ -28,23 +28,23 @@
     }
   },
   "minimum": {
-    "desktop": "2.38.0",
+    "desktop": "2.42.0",
     "phone": "0.42.0"
   },
   "desktop": {
-    "version": "2.41.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.41.0/Elite-4-Lazy-Vendor-Desk-2.41.0.exe",
-    "sha256": "5c23a162764be7ea5e48b7c4e2adcdf1101dbbc45e11f646dc5bdef47fbf1fe2",
-    "size": 111947902,
-    "notes": "New: Paid with. Record how each transaction was paid (Cash, Card, Zelle, Venmo, Cash App, PayPal or your own), or split it between methods. History shows it, Accounting totals it with the cash in the box, and Settings → Payment Methods sets the list. Phones need this update before they can save to the shop's cloud.",
+    "version": "2.42.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.42.0/Elite-4-Lazy-Vendor-Desk-2.42.0.exe",
+    "sha256": "5b04bb0bf8467d72b2f34b49b805295a9f780709feb20facaa6ea7e317bf2164",
+    "size": 111955131,
+    "notes": "E4C Back Room: trades are finished at the register. On [Process Buy/Sell/Trade], a trade at the shop where money changes hands has Send to Register: the register adds the tax (or pays out), takes the money and saves it. Trades Waiting on the register, Tax included for out-the-door deals, Pay Out by cash or app with the customer's signature on the card reader (or a paper store copy). A trade's receipt shows only what the customer received; no cashier on receipts. Phones: History shows trades finished at the register.",
     "date": "2026-12-04"
   },
   "store": {
-    "version": "2.40.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.40.0/E4C-Back-Room-2.40.0.exe",
-    "sha256": "0b8900a77138d46e384b804685f1eefe5f7a73cdb01684d39682407f179a9d06",
-    "size": 111875046,
-    "notes": "E4C Back Room: employees with PINs and a lock on the register (F12), manager approval for No Tax, big discounts and Settings, No Tax with a reason, Discount's Pays with tax (the out-the-door price), E-Trans (Venmo, Zelle, PayPal, Cash App) and Split Payment.",
+    "version": "2.42.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.42.0/E4C-Back-Room-2.42.0.exe",
+    "sha256": "38655c4da0be3e56120ec63fd7b8d6a840e60d9546599e448aeb766cf23fca5d",
+    "size": 111894077,
+    "notes": "E4C Back Room: trades are finished at the register. On [Process Buy/Sell/Trade], a trade at the shop where money changes hands has Send to Register: the register adds the tax (or pays out), takes the money and saves it. Trades Waiting on the register, Tax included for out-the-door deals, Pay Out by cash or app with the customer's signature on the card reader (or a paper store copy). A trade's receipt shows only what the customer received; no cashier on receipts. Phones: History shows trades finished at the register.",
     "date": "2026-12-04"
   }
 }
