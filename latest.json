@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.41.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.41.0/lvd-web-0.41.0.zip",
-      "sha256": "acb9d23821f8e5cb259d41d61702a595cde033ed25a99284da02063926518eb5",
+      "version": "0.42.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.42.0/lvd-web-0.42.0.zip",
+      "sha256": "1e09c8c1fd3ea2dcfeb69663dd6b8d0f179266e27d4b6e783ff79d2bf3a46f31",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "New: E4C Back Room, the store's program, with a register for cash sales (8% sales tax, receipt printer and cash drawer). Register sales show their tax and payment in Transaction History and can't be edited (Delete still works). Every copy needs this update before it can save to the shop's cloud.",
-      "date": "2026-12-03"
+      "notes": "New: Paid with. Record how each transaction was paid (Cash, Card, Zelle, Venmo, Cash App, PayPal or your own), or split it between methods. History shows it, Accounting totals it with the cash in the box, and Settings → Payment Methods sets the list. Phones need this update before they can save to the shop's cloud.",
+      "date": "2026-12-04"
     },
     "ios": {
       "version": "0.19.1",
@@ -29,15 +29,15 @@
   },
   "minimum": {
     "desktop": "2.38.0",
-    "phone": "0.41.0"
+    "phone": "0.42.0"
   },
   "desktop": {
-    "version": "2.38.4",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.38.4/Elite-4-Lazy-Vendor-Desk-2.38.4.exe",
-    "sha256": "50856c68c0a6748910cf3634d89fc4b9273790b8d6d3fe0279b7a0e1bf29907f",
-    "size": 111913676,
-    "notes": "E4C Back Room: receipts print as a picture through Windows (Settings → Receipt → Print with). Windows, as a page is there as a backup.",
-    "date": "2026-12-03"
+    "version": "2.41.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.41.0/Elite-4-Lazy-Vendor-Desk-2.41.0.exe",
+    "sha256": "5c23a162764be7ea5e48b7c4e2adcdf1101dbbc45e11f646dc5bdef47fbf1fe2",
+    "size": 111947902,
+    "notes": "New: Paid with. Record how each transaction was paid (Cash, Card, Zelle, Venmo, Cash App, PayPal or your own), or split it between methods. History shows it, Accounting totals it with the cash in the box, and Settings → Payment Methods sets the list. Phones need this update before they can save to the shop's cloud.",
+    "date": "2026-12-04"
   },
   "store": {
     "version": "2.40.0",
