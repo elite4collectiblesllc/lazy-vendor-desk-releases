@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.44.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.44.0/lvd-web-0.44.0.zip",
-      "sha256": "54008ae6bfbd9dd499fff694e49cc1b6dd7453e520107982dc111462629375f1",
+      "version": "0.45.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.45.0/lvd-web-0.45.0.zip",
+      "sha256": "ddd422aa336658325c55026846111a2afeff2afbdd89e24cd8bf9554236a04bc",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "E4C Back Room: refunds (Refund on the register, or in Transaction History; a card refund goes back to the card, and the items can go back in stock), the cash drawer (Open the Drawer, Paid In / Out, Close Out Drawer with a count and a report), a Sticky Note button on a trade at the register (to finish it later), and a Shop button under Location Acquired. Fixed: the other computers show Send to Register as soon as Back Room is connected, and Transaction History's bottom line has small dots again. Phone: refunds show in History and Accounting.",
+      "notes": "Market Price (each) now shows on a trade's outgoing items too (on the computers and phones): filled from Last Comp, or typed to remember what it was comped at. It's for reference only and doesn't change the trade. Transaction History shows it. Phone: the Outgoing Items boxes are rearranged (Item on its own line), and Send to Register: at the store (Location Acquired is Shop), a trade where money changes hands goes to E4C Back Room's register (Trades Waiting) instead of being completed on the phone.",
       "date": "2026-12-04"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.44.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.44.0/Elite-4-Lazy-Vendor-Desk-2.44.0.exe",
-    "sha256": "4c17cc1cb02a235d826c0a24e64cd419ed1f15bf0030289e58c9442a71e34368",
-    "size": 111971682,
-    "notes": "E4C Back Room: refunds (Refund on the register, or in Transaction History; a card refund goes back to the card, and the items can go back in stock), the cash drawer (Open the Drawer, Paid In / Out, Close Out Drawer with a count and a report), a Sticky Note button on a trade at the register (to finish it later), and a Shop button under Location Acquired. Fixed: the other computers show Send to Register as soon as Back Room is connected, and Transaction History's bottom line has small dots again. Phone: refunds show in History and Accounting.",
+    "version": "2.45.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.45.0/Elite-4-Lazy-Vendor-Desk-2.45.0.exe",
+    "sha256": "0257d80da61bf81aab3155be34e5a11257424e8ef04b9c3f740af64a0d096b68",
+    "size": 111974825,
+    "notes": "Market Price (each) now shows on a trade's outgoing items too (on the computers and phones): filled from Last Comp, or typed to remember what it was comped at. It's for reference only and doesn't change the trade. Transaction History shows it. Phone: the Outgoing Items boxes are rearranged (Item on its own line), and Send to Register: at the store (Location Acquired is Shop), a trade where money changes hands goes to E4C Back Room's register (Trades Waiting) instead of being completed on the phone.",
     "date": "2026-12-04"
   },
   "store": {
-    "version": "2.44.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.44.0/E4C-Back-Room-2.44.0.exe",
-    "sha256": "f65bad9fc30dcbe2e5b86f50fbe2d2390e784bf92d87e240f9c8b3416f29a8cf",
-    "size": 111913784,
-    "notes": "E4C Back Room: refunds (Refund on the register, or in Transaction History; a card refund goes back to the card, and the items can go back in stock), the cash drawer (Open the Drawer, Paid In / Out, Close Out Drawer with a count and a report), a Sticky Note button on a trade at the register (to finish it later), and a Shop button under Location Acquired. Fixed: the other computers show Send to Register as soon as Back Room is connected, and Transaction History's bottom line has small dots again. Phone: refunds show in History and Accounting.",
+    "version": "2.45.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.45.0/E4C-Back-Room-2.45.0.exe",
+    "sha256": "955959ac6d5291ada9f135d212d21e2f852b7d971d8d193a1f1bb5dd41c23535",
+    "size": 111910758,
+    "notes": "Market Price (each) now shows on a trade's outgoing items too (on the computers and phones): filled from Last Comp, or typed to remember what it was comped at. It's for reference only and doesn't change the trade. Transaction History shows it. Phone: the Outgoing Items boxes are rearranged (Item on its own line), and Send to Register: at the store (Location Acquired is Shop), a trade where money changes hands goes to E4C Back Room's register (Trades Waiting) instead of being completed on the phone.",
     "date": "2026-12-04"
   }
 }
