@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.45.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.45.0/lvd-web-0.45.0.zip",
-      "sha256": "ddd422aa336658325c55026846111a2afeff2afbdd89e24cd8bf9554236a04bc",
+      "version": "0.46.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.46.0/lvd-web-0.46.0.zip",
+      "sha256": "df21cad5a525302b768acea327356a00d519791c43939bfa4ee828d5575369c1",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Market Price (each) now shows on a trade's outgoing items too (on the computers and phones): filled from Last Comp, or typed to remember what it was comped at. It's for reference only and doesn't change the trade. Transaction History shows it. Phone: the Outgoing Items boxes are rearranged (Item on its own line), and Send to Register: at the store (Location Acquired is Shop), a trade where money changes hands goes to E4C Back Room's register (Trades Waiting) instead of being completed on the phone.",
+      "notes": "Each item's name stands out on Process Buy/Sell/Trade (bold, with a dark bar on the left), on computers and phones. E4C Back Room: Settings → Shop → Count the cash drawer (turn it off and the register doesn't ask for starting cash, and Close Out Drawer skips the count). Phone: incoming items are cleaner (Date Acq at the top, Qty and Market Value side by side, Set Cost for a card's own cost), and owners can name each sign-in so the register shows who sent a trade.",
       "date": "2026-12-04"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.45.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.45.0/Elite-4-Lazy-Vendor-Desk-2.45.0.exe",
-    "sha256": "0257d80da61bf81aab3155be34e5a11257424e8ef04b9c3f740af64a0d096b68",
-    "size": 111974825,
-    "notes": "Market Price (each) now shows on a trade's outgoing items too (on the computers and phones): filled from Last Comp, or typed to remember what it was comped at. It's for reference only and doesn't change the trade. Transaction History shows it. Phone: the Outgoing Items boxes are rearranged (Item on its own line), and Send to Register: at the store (Location Acquired is Shop), a trade where money changes hands goes to E4C Back Room's register (Trades Waiting) instead of being completed on the phone.",
+    "version": "2.46.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.46.0/Elite-4-Lazy-Vendor-Desk-2.46.0.exe",
+    "sha256": "d31d4852d35beec1d84465d5d984d2c2425ae30ef514262681b5a356d61ba7c4",
+    "size": 111975501,
+    "notes": "Each item's name stands out on Process Buy/Sell/Trade (bold, with a dark bar on the left), on computers and phones. E4C Back Room: Settings → Shop → Count the cash drawer (turn it off and the register doesn't ask for starting cash, and Close Out Drawer skips the count). Phone: incoming items are cleaner (Date Acq at the top, Qty and Market Value side by side, Set Cost for a card's own cost), and owners can name each sign-in so the register shows who sent a trade.",
     "date": "2026-12-04"
   },
   "store": {
-    "version": "2.45.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.45.0/E4C-Back-Room-2.45.0.exe",
-    "sha256": "955959ac6d5291ada9f135d212d21e2f852b7d971d8d193a1f1bb5dd41c23535",
-    "size": 111910758,
-    "notes": "Market Price (each) now shows on a trade's outgoing items too (on the computers and phones): filled from Last Comp, or typed to remember what it was comped at. It's for reference only and doesn't change the trade. Transaction History shows it. Phone: the Outgoing Items boxes are rearranged (Item on its own line), and Send to Register: at the store (Location Acquired is Shop), a trade where money changes hands goes to E4C Back Room's register (Trades Waiting) instead of being completed on the phone.",
+    "version": "2.46.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.46.0/E4C-Back-Room-2.46.0.exe",
+    "sha256": "f8f116dd43bbf65370a7e16be923e6d18e1f975d1ae9f13634333e84bf64a6bb",
+    "size": 111911773,
+    "notes": "Each item's name stands out on Process Buy/Sell/Trade (bold, with a dark bar on the left), on computers and phones. E4C Back Room: Settings → Shop → Count the cash drawer (turn it off and the register doesn't ask for starting cash, and Close Out Drawer skips the count). Phone: incoming items are cleaner (Date Acq at the top, Qty and Market Value side by side, Set Cost for a card's own cost), and owners can name each sign-in so the register shows who sent a trade.",
     "date": "2026-12-04"
   }
 }
