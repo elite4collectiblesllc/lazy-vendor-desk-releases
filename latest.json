@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.50.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.50.0/Elite-4-Lazy-Vendor-Desk-2.50.0.exe",
-    "sha256": "2459bcaf22562f8531e0f97a5f24a117d78d2d71e0a3e6377efe83c6af3e9ab2",
-    "size": 112637493,
-    "notes": "E4C Back Room: Merge With Another Account on a customer's page (Customers tab), for when the same person ends up with two accounts. Everything moves to the account with the E4C App login: purchases, credit, history and details.",
+    "version": "2.51.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.51.0/Elite-4-Lazy-Vendor-Desk-2.51.0.exe",
+    "sha256": "4c51d59018e50398fb393e301ea2ac2dea0baa5a0923a8975e73e7cc01a4a2ba",
+    "size": 112643313,
+    "notes": "Put the tabs in your own order: drag a tab left or right along the top to move it. Each computer keeps its own order; Settings → Theme → Reset Tab Order puts the usual order back.",
     "date": "2026-12-05"
   },
   "store": {
-    "version": "2.50.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.50.0/E4C-Back-Room-2.50.0.exe",
-    "sha256": "f7b7b5d34e04b7e848c7656bd7d006d9952cc9c0e18cad0380987de563c64dbf",
-    "size": 112574732,
-    "notes": "E4C Back Room: Merge With Another Account on a customer's page (Customers tab), for when the same person ends up with two accounts. Everything moves to the account with the E4C App login: purchases, credit, history and details.",
+    "version": "2.51.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.51.0/E4C-Back-Room-2.51.0.exe",
+    "sha256": "29d3ca87c6fcc5d621e46e39e4b43962eefa2252c9604ee83f15db689f596653",
+    "size": 112578446,
+    "notes": "Put the tabs in your own order: drag a tab left or right along the top to move it. Each computer keeps its own order; Settings → Theme → Reset Tab Order puts the usual order back.",
     "date": "2026-12-05"
   }
 }
