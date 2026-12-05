@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.47.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.47.3/Elite-4-Lazy-Vendor-Desk-2.47.3.exe",
-    "sha256": "d55500e6c7f1b1f16964dfbcc8e2c4ccfdbc155211931c449c300bcb285ff572",
-    "size": 111982777,
-    "notes": "Trades and payouts finished at the register print their labels. Transaction History can show just Today. The Inventory Manager and opened transactions are easier to read (shaded rows, item names in bold).",
+    "version": "2.48.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.48.0/Elite-4-Lazy-Vendor-Desk-2.48.0.exe",
+    "sha256": "f65f88c3bf67cf9d2600ec186ddbd0af4b68c961b7116f4910c3f289f1b0717c",
+    "size": 112002022,
+    "notes": "New: Tax Report, at the bottom of the Accounting tab. Pick a month, a quarter, a year or a date range to see the store's sales tax (from the register), each card show, an income summary and every No Tax sale. Save it as a PDF or an Excel file for your accountant.",
     "date": "2026-12-05"
   },
   "store": {
-    "version": "2.47.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.47.3/E4C-Back-Room-2.47.3.exe",
-    "sha256": "029bd9e08caab965ec4d14509ed0c0015e99c9dbecaa261283fe16a4b7c68fec",
-    "size": 111924856,
-    "notes": "Trades and payouts finished at the register print their labels. Transaction History can show just Today. The Inventory Manager and opened transactions are easier to read (shaded rows, item names in bold).",
+    "version": "2.48.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.48.0/E4C-Back-Room-2.48.0.exe",
+    "sha256": "f8ff2494118110143ea88a0333fd1f7c9fa0861508ecbeb8cba417deb84c5fc8",
+    "size": 111933305,
+    "notes": "New: Tax Report, at the bottom of the Accounting tab. Pick a month, a quarter, a year or a date range to see the store's sales tax (from the register), each card show, an income summary and every No Tax sale. Save it as a PDF or an Excel file for your accountant.",
     "date": "2026-12-05"
   }
 }
