@@ -28,23 +28,23 @@
     }
   },
   "minimum": {
-    "desktop": "2.44.0",
+    "desktop": "2.49.0",
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.48.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.48.0/Elite-4-Lazy-Vendor-Desk-2.48.0.exe",
-    "sha256": "f65f88c3bf67cf9d2600ec186ddbd0af4b68c961b7116f4910c3f289f1b0717c",
-    "size": 112002022,
-    "notes": "New: Tax Report, at the bottom of the Accounting tab. Pick a month, a quarter, a year or a date range to see the store's sales tax (from the register), each card show, an income summary and every No Tax sale. Save it as a PDF or an Excel file for your accountant.",
+    "version": "2.49.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.49.0/Elite-4-Lazy-Vendor-Desk-2.49.0.exe",
+    "sha256": "27aa5acedf1c134b22f31388cc4ea5ae89515af19fea23e8aff443809e4b6fea",
+    "size": 112636255,
+    "notes": "E4C Back Room: customers and credit from the E4C App. Pick or add a customer at the register (scan their E4C card, or a phone number or name), their tier discount on singles and slabs, trade and store credit, credit back on refunds, and a new Customers tab with import and export. Sign the register in under Settings → E4C App.",
     "date": "2026-12-05"
   },
   "store": {
-    "version": "2.48.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.48.0/E4C-Back-Room-2.48.0.exe",
-    "sha256": "f8ff2494118110143ea88a0333fd1f7c9fa0861508ecbeb8cba417deb84c5fc8",
-    "size": 111933305,
-    "notes": "New: Tax Report, at the bottom of the Accounting tab. Pick a month, a quarter, a year or a date range to see the store's sales tax (from the register), each card show, an income summary and every No Tax sale. Save it as a PDF or an Excel file for your accountant.",
+    "version": "2.49.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.49.0/E4C-Back-Room-2.49.0.exe",
+    "sha256": "1341e965160c1c10992fe29ec217a3aae2637c73575615d38d4116ea434d1e18",
+    "size": 112571577,
+    "notes": "E4C Back Room: customers and credit from the E4C App. Pick or add a customer at the register (scan their E4C card, or a phone number or name), their tier discount on singles and slabs, trade and store credit, credit back on refunds, and a new Customers tab with import and export. Sign the register in under Settings → E4C App.",
     "date": "2026-12-05"
   }
 }
