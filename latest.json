@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.47.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.1/lvd-web-0.47.1.zip",
-      "sha256": "50ed1dedad265e4fcbd277288e0064d01f96bf951c89d70670f38bf44ecb296e",
+      "version": "0.47.2",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.2/lvd-web-0.47.2.zip",
+      "sha256": "45a702f16962bd557f6b5e77b18c38c2b540f8f5fc5aa6055043d6ef69fdd418",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Zebra labels: more room at the top and bottom, so a label the printer places a little high keeps its first line. Deckbox labels show the Date Acquired for items added before the last update.",
+      "notes": "Notes (the colored boxes) go away by themselves after 8 seconds, or sooner with a tap. Tapping the note above Location Acquired no longer opens its list. Room again between Complete Transaction and Sticky Note | Clear.",
       "date": "2026-12-05"
     },
     "ios": {
