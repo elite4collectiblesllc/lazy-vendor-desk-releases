@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.47.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.47.1/Elite-4-Lazy-Vendor-Desk-2.47.1.exe",
-    "sha256": "22ff4ef43cd227bdbff02dbc117e856b2cd3285f7886d05573ea656cfd4f7681",
-    "size": 111986515,
-    "notes": "Zebra labels: more room at the top and bottom, so a label the printer places a little high keeps its first line. Deckbox labels show the Date Acquired for items added before the last update.",
+    "version": "2.47.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.47.2/Elite-4-Lazy-Vendor-Desk-2.47.2.exe",
+    "sha256": "39e439b8e95afe52dde17ef83b8e891acad693e1ecf53d6414e435c4f8f5a639",
+    "size": 111983659,
+    "notes": "Updates tidy up after themselves: the program always switches back to its main file after an update, and the extra \"- update\" files left in its folder are removed.",
     "date": "2026-12-05"
   },
   "store": {
-    "version": "2.47.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.47.1/E4C-Back-Room-2.47.1.exe",
-    "sha256": "63c28f232466d5ee4cecfae66a0aa7d4ac84919d0d27eca3e3a05b104237c52d",
-    "size": 111917491,
-    "notes": "Zebra labels: more room at the top and bottom, so a label the printer places a little high keeps its first line. Deckbox labels show the Date Acquired for items added before the last update.",
+    "version": "2.47.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.47.2/E4C-Back-Room-2.47.2.exe",
+    "sha256": "12d691f6ee3c6e56d9c4e6f7bd10a587dc6a67be043f7b92deb2079cb6c6aa50",
+    "size": 111920962,
+    "notes": "Updates tidy up after themselves: the program always switches back to its main file after an update, and the extra \"- update\" files left in its folder are removed.",
     "date": "2026-12-05"
   }
 }
