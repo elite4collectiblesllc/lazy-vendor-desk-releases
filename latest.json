@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.47.4",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.4/lvd-web-0.47.4.zip",
-      "sha256": "802772d35a691588a04aad15e72878e09094cef8d4b4d5b87d800f65b9307791",
+      "version": "0.47.5",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.5/lvd-web-0.47.5.zip",
+      "sha256": "5cc48e773376aedcdc2e9b18f9e8835fbe31cbada7dbd4604c3ac8453e8931d9",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "The app no longer zooms in on an iPhone or iPad (a double tap could leave an iPad stuck zoomed in).",
+      "notes": "History shows a register sale's customer from E4C Back Room, their tier discount and the credit used; a refund given back as store credit says so, and Accounting's Payments no longer counts store credit as cash.",
       "date": "2026-12-05"
     },
     "ios": {
