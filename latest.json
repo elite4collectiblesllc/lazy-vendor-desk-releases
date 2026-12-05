@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.47.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.0/lvd-web-0.47.0.zip",
-      "sha256": "af5b6867b71fe59f591474d6d98adad8a43f7ca68d96f918da0aff4785d14721",
+      "version": "0.47.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.1/lvd-web-0.47.1.zip",
+      "sha256": "50ed1dedad265e4fcbd277288e0064d01f96bf951c89d70670f38bf44ecb296e",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Zebra label printers: Settings → Label Printer → Zebra prints 1.25 × 1\" labels with Description 1 and 2, condition, cert #, Date Acquired, Product ID and barcode. A computer without a label printer can send its labels to the one that has it (On another computer). Try one Print Test Label first.",
+      "notes": "Zebra labels: more room at the top and bottom, so a label the printer places a little high keeps its first line. Deckbox labels show the Date Acquired for items added before the last update.",
       "date": "2026-12-05"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.47.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.47.0/Elite-4-Lazy-Vendor-Desk-2.47.0.exe",
-    "sha256": "b5f2a74f0700706a85b3201bfa0f70457986e82e3238d0d68ec22f41428d9a88",
-    "size": 111978582,
-    "notes": "Zebra label printers: Settings → Label Printer → Zebra prints 1.25 × 1\" labels with Description 1 and 2, condition, cert #, Date Acquired, Product ID and barcode. A computer without a label printer can send its labels to the one that has it (On another computer). Try one Print Test Label first.",
+    "version": "2.47.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.47.1/Elite-4-Lazy-Vendor-Desk-2.47.1.exe",
+    "sha256": "22ff4ef43cd227bdbff02dbc117e856b2cd3285f7886d05573ea656cfd4f7681",
+    "size": 111986515,
+    "notes": "Zebra labels: more room at the top and bottom, so a label the printer places a little high keeps its first line. Deckbox labels show the Date Acquired for items added before the last update.",
     "date": "2026-12-05"
   },
   "store": {
-    "version": "2.47.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.47.0/E4C-Back-Room-2.47.0.exe",
-    "sha256": "e995a2a687f950a575a9c489ace1e6255ff7e2530da7a5f3455064110dd0e21c",
-    "size": 111920042,
-    "notes": "Zebra label printers: Settings → Label Printer → Zebra prints 1.25 × 1\" labels with Description 1 and 2, condition, cert #, Date Acquired, Product ID and barcode. A computer without a label printer can send its labels to the one that has it (On another computer). Try one Print Test Label first.",
+    "version": "2.47.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.47.1/E4C-Back-Room-2.47.1.exe",
+    "sha256": "63c28f232466d5ee4cecfae66a0aa7d4ac84919d0d27eca3e3a05b104237c52d",
+    "size": 111917491,
+    "notes": "Zebra labels: more room at the top and bottom, so a label the printer places a little high keeps its first line. Deckbox labels show the Date Acquired for items added before the last update.",
     "date": "2026-12-05"
   }
 }
