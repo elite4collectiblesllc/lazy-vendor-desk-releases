@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.47.2",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.2/lvd-web-0.47.2.zip",
-      "sha256": "abac72f50db827eeddb23ec6667247d0e7905554d1d14c70a384de7413221d7c",
+      "version": "0.47.3",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.3/lvd-web-0.47.3.zip",
+      "sha256": "b42a86df27da3e7cafe62e6e27aebe3191f886cbbc11dcfe699e8af7fb1150e9",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Trades and payouts finished at the register print their labels. Transaction History can show just Today. The Inventory Manager and opened transactions are easier to read (shaded rows, item names in bold).",
+      "notes": "Everything from both of tonight's updates: notes go away by themselves (or with a tap), room under Complete Transaction, History's Show menu, and an opened trade's items in their own boxes.",
       "date": "2026-12-05"
     },
     "ios": {
