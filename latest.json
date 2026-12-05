@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.51.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.51.0/Elite-4-Lazy-Vendor-Desk-2.51.0.exe",
-    "sha256": "4c51d59018e50398fb393e301ea2ac2dea0baa5a0923a8975e73e7cc01a4a2ba",
-    "size": 112643313,
-    "notes": "Put the tabs in your own order: drag a tab left or right along the top to move it. Each computer keeps its own order; Settings → Theme → Reset Tab Order puts the usual order back.",
+    "version": "2.52.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.52.0/Elite-4-Lazy-Vendor-Desk-2.52.0.exe",
+    "sha256": "35cedbf0a50b52aad27126868eff7b0cc2bb0c814df2246b13d8600607c806a3",
+    "size": 112639983,
+    "notes": "E4C Back Room: a sale worked out on the trade tab and paid at the register can now be refunded like any register sale. The register has a Round button: tickets are exact to start with, and Round takes the total to the nearest dollar when the customer agrees (Settings, Shop: Round every ticket automatically does it every time instead).",
     "date": "2026-12-05"
   },
   "store": {
-    "version": "2.51.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.51.0/E4C-Back-Room-2.51.0.exe",
-    "sha256": "29d3ca87c6fcc5d621e46e39e4b43962eefa2252c9604ee83f15db689f596653",
-    "size": 112578446,
-    "notes": "Put the tabs in your own order: drag a tab left or right along the top to move it. Each computer keeps its own order; Settings → Theme → Reset Tab Order puts the usual order back.",
+    "version": "2.52.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.52.0/E4C-Back-Room-2.52.0.exe",
+    "sha256": "1fdd85673bd8c74ba3b2f8c435c8a296295c5c65fb764402c39362fa233b361a",
+    "size": 112573894,
+    "notes": "E4C Back Room: a sale worked out on the trade tab and paid at the register can now be refunded like any register sale. The register has a Round button: tickets are exact to start with, and Round takes the total to the nearest dollar when the customer agrees (Settings, Shop: Round every ticket automatically does it every time instead).",
     "date": "2026-12-05"
   }
 }
