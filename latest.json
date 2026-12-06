@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.49.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.49.0/lvd-web-0.49.0.zip",
-      "sha256": "0f2e216159117c274b6916eff24cb1104a6ac9d18f9c5669be0b7cb3a88e0534",
+      "version": "0.50.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.50.0/lvd-web-0.50.0.zip",
+      "sha256": "51bd8a333b7302a30f37308183fc15df9a5a49544cd41bcb0f4a6ee9a6b02d01",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "E4C Back Room: trade returns at the register. Scan a trade's receipt (or, without it, Return in Transaction History with a manager's PIN), then undo the trade, return some items, or change the cash. The tax is worked out again and the difference goes back the way it was paid (or the customer pays it); the trade is updated and its cards and items follow in the inventory. Everyone needs this version to keep saving to the shop's cloud. Also: Accounting and the Tax Report no longer go blank when a setting changes before Transaction History is opened.",
+      "notes": "E4C Back Room: a card fee on credit cards (Settings → Shop → Card fee). The card reader reads the card first: a debit or prepaid card is charged as it is; a credit card's fee is shown and the cashier asks the customer before charging (Charge, Another Card or Pay Another Way). The fee has its own line on the receipt, isn't taxed, and refunds and trade returns give back its share. Every computer needs this version to keep saving to the shop's cloud.",
       "date": "2026-12-06"
     },
     "ios": {
@@ -28,23 +28,23 @@
     }
   },
   "minimum": {
-    "desktop": "2.54.0",
+    "desktop": "2.55.0",
     "phone": "0.49.0"
   },
   "desktop": {
-    "version": "2.54.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.54.0/Elite-4-Lazy-Vendor-Desk-2.54.0.exe",
-    "sha256": "c3813620c0d510adb59dcea4b98e4b1d39806284df80be59e9bb3b2c6e0c17c8",
-    "size": 112676968,
-    "notes": "E4C Back Room: trade returns at the register. Scan a trade's receipt (or, without it, Return in Transaction History with a manager's PIN), then undo the trade, return some items, or change the cash. The tax is worked out again and the difference goes back the way it was paid (or the customer pays it); the trade is updated and its cards and items follow in the inventory. Everyone needs this version to keep saving to the shop's cloud. Also: Accounting and the Tax Report no longer go blank when a setting changes before Transaction History is opened.",
+    "version": "2.55.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.55.0/Elite-4-Lazy-Vendor-Desk-2.55.0.exe",
+    "sha256": "49433bb5dc362bf720f3102d74c84c8f8407b1c9f9871cfe1373aaa5a8fa2062",
+    "size": 112683254,
+    "notes": "E4C Back Room: a card fee on credit cards (Settings → Shop → Card fee). The card reader reads the card first: a debit or prepaid card is charged as it is; a credit card's fee is shown and the cashier asks the customer before charging (Charge, Another Card or Pay Another Way). The fee has its own line on the receipt, isn't taxed, and refunds and trade returns give back its share. Every computer needs this version to keep saving to the shop's cloud.",
     "date": "2026-12-06"
   },
   "store": {
-    "version": "2.54.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.54.0/E4C-Back-Room-2.54.0.exe",
-    "sha256": "84bda3baced30dbae102e056d6d2718ca54e2ed93d7932bb378818c396574499",
-    "size": 112616934,
-    "notes": "E4C Back Room: trade returns at the register. Scan a trade's receipt (or, without it, Return in Transaction History with a manager's PIN), then undo the trade, return some items, or change the cash. The tax is worked out again and the difference goes back the way it was paid (or the customer pays it); the trade is updated and its cards and items follow in the inventory. Everyone needs this version to keep saving to the shop's cloud. Also: Accounting and the Tax Report no longer go blank when a setting changes before Transaction History is opened.",
+    "version": "2.55.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.55.0/E4C-Back-Room-2.55.0.exe",
+    "sha256": "3ba1d79fa6a6580762df7fde1741ed9517a208b10824ce1d1b184b4da507f076",
+    "size": 112621051,
+    "notes": "E4C Back Room: a card fee on credit cards (Settings → Shop → Card fee). The card reader reads the card first: a debit or prepaid card is charged as it is; a credit card's fee is shown and the cashier asks the customer before charging (Charge, Another Card or Pay Another Way). The fee has its own line on the receipt, isn't taxed, and refunds and trade returns give back its share. Every computer needs this version to keep saving to the shop's cloud.",
     "date": "2026-12-06"
   }
 }
