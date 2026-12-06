@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.48.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.48.0/lvd-web-0.48.0.zip",
-      "sha256": "321b9a7f65486d869116e6942a5f0186e71446e9e843477ef16cae7f98a0e64b",
+      "version": "0.49.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.49.0/lvd-web-0.49.0.zip",
+      "sha256": "0f2e216159117c274b6916eff24cb1104a6ac9d18f9c5669be0b7cb3a88e0534",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Offer percentages: each incoming card gets an Offer % of its Market Value and an Offer Value, with Offer % for all. Cost Basis and Cash Added are worked out from the offers (type a different cash and every offer moves the same; type 0 for an even trade). Transaction History's Edit: a trade finished at the register can be corrected (its cards' details), sales are refunded instead, and every edit notes what changed. The incoming columns start at the shop's widths, and History stays as wide as the trade screen on big monitors. E4C Back Room: the customer's Trade Credit and Store Credit are the credit buttons, and Void Sale moved to the bar under the sale.",
+      "notes": "E4C Back Room: trade returns at the register. Scan a trade's receipt (or, without it, Return in Transaction History with a manager's PIN), then undo the trade, return some items, or change the cash. The tax is worked out again and the difference goes back the way it was paid (or the customer pays it); the trade is updated and its cards and items follow in the inventory. Everyone needs this version to keep saving to the shop's cloud. Also: Accounting and the Tax Report no longer go blank when a setting changes before Transaction History is opened.",
       "date": "2026-12-06"
     },
     "ios": {
@@ -28,23 +28,23 @@
     }
   },
   "minimum": {
-    "desktop": "2.49.0",
-    "phone": "0.44.0"
+    "desktop": "2.54.0",
+    "phone": "0.49.0"
   },
   "desktop": {
-    "version": "2.53.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.53.0/Elite-4-Lazy-Vendor-Desk-2.53.0.exe",
-    "sha256": "57737244e6ae9cec141dec18819b4d7bd859f750d04d8a7cf1225f441d224693",
-    "size": 112653054,
-    "notes": "Offer percentages: each incoming card gets an Offer % of its Market Value and an Offer Value, with Offer % for all. Cost Basis and Cash Added are worked out from the offers (type a different cash and every offer moves the same; type 0 for an even trade). Transaction History's Edit: a trade finished at the register can be corrected (its cards' details), sales are refunded instead, and every edit notes what changed. The incoming columns start at the shop's widths, and History stays as wide as the trade screen on big monitors. E4C Back Room: the customer's Trade Credit and Store Credit are the credit buttons, and Void Sale moved to the bar under the sale.",
+    "version": "2.54.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.54.0/Elite-4-Lazy-Vendor-Desk-2.54.0.exe",
+    "sha256": "c3813620c0d510adb59dcea4b98e4b1d39806284df80be59e9bb3b2c6e0c17c8",
+    "size": 112676968,
+    "notes": "E4C Back Room: trade returns at the register. Scan a trade's receipt (or, without it, Return in Transaction History with a manager's PIN), then undo the trade, return some items, or change the cash. The tax is worked out again and the difference goes back the way it was paid (or the customer pays it); the trade is updated and its cards and items follow in the inventory. Everyone needs this version to keep saving to the shop's cloud. Also: Accounting and the Tax Report no longer go blank when a setting changes before Transaction History is opened.",
     "date": "2026-12-06"
   },
   "store": {
-    "version": "2.53.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.53.0/E4C-Back-Room-2.53.0.exe",
-    "sha256": "2260dbeb82ce2d2ec6e2a2c2b966abb7184b6d7f92dd54010b8956faed70afc8",
-    "size": 112588221,
-    "notes": "Offer percentages: each incoming card gets an Offer % of its Market Value and an Offer Value, with Offer % for all. Cost Basis and Cash Added are worked out from the offers (type a different cash and every offer moves the same; type 0 for an even trade). Transaction History's Edit: a trade finished at the register can be corrected (its cards' details), sales are refunded instead, and every edit notes what changed. The incoming columns start at the shop's widths, and History stays as wide as the trade screen on big monitors. E4C Back Room: the customer's Trade Credit and Store Credit are the credit buttons, and Void Sale moved to the bar under the sale.",
+    "version": "2.54.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.54.0/E4C-Back-Room-2.54.0.exe",
+    "sha256": "84bda3baced30dbae102e056d6d2718ca54e2ed93d7932bb378818c396574499",
+    "size": 112616934,
+    "notes": "E4C Back Room: trade returns at the register. Scan a trade's receipt (or, without it, Return in Transaction History with a manager's PIN), then undo the trade, return some items, or change the cash. The tax is worked out again and the difference goes back the way it was paid (or the customer pays it); the trade is updated and its cards and items follow in the inventory. Everyone needs this version to keep saving to the shop's cloud. Also: Accounting and the Tax Report no longer go blank when a setting changes before Transaction History is opened.",
     "date": "2026-12-06"
   }
 }
