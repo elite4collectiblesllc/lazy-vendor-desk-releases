@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.47.5",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.47.5/lvd-web-0.47.5.zip",
-      "sha256": "5cc48e773376aedcdc2e9b18f9e8835fbe31cbada7dbd4604c3ac8453e8931d9",
+      "version": "0.48.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.48.0/lvd-web-0.48.0.zip",
+      "sha256": "321b9a7f65486d869116e6942a5f0186e71446e9e843477ef16cae7f98a0e64b",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "History shows a register sale's customer from E4C Back Room, their tier discount and the credit used; a refund given back as store credit says so, and Accounting's Payments no longer counts store credit as cash.",
-      "date": "2026-12-05"
+      "notes": "Offer percentages: each incoming card gets an Offer % of its Market Value and an Offer Value, with Offer % for all. Cost Basis and Cash Added are worked out from the offers (type a different cash and every offer moves the same; type 0 for an even trade). Transaction History's Edit: a trade finished at the register can be corrected (its cards' details), sales are refunded instead, and every edit notes what changed. The incoming columns start at the shop's widths, and History stays as wide as the trade screen on big monitors. E4C Back Room: the customer's Trade Credit and Store Credit are the credit buttons, and Void Sale moved to the bar under the sale.",
+      "date": "2026-12-06"
     },
     "ios": {
       "version": "0.19.1",
@@ -32,19 +32,19 @@
     "phone": "0.44.0"
   },
   "desktop": {
-    "version": "2.52.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.52.0/Elite-4-Lazy-Vendor-Desk-2.52.0.exe",
-    "sha256": "35cedbf0a50b52aad27126868eff7b0cc2bb0c814df2246b13d8600607c806a3",
-    "size": 112639983,
-    "notes": "E4C Back Room: a sale worked out on the trade tab and paid at the register can now be refunded like any register sale. The register has a Round button: tickets are exact to start with, and Round takes the total to the nearest dollar when the customer agrees (Settings, Shop: Round every ticket automatically does it every time instead).",
-    "date": "2026-12-05"
+    "version": "2.53.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.53.0/Elite-4-Lazy-Vendor-Desk-2.53.0.exe",
+    "sha256": "57737244e6ae9cec141dec18819b4d7bd859f750d04d8a7cf1225f441d224693",
+    "size": 112653054,
+    "notes": "Offer percentages: each incoming card gets an Offer % of its Market Value and an Offer Value, with Offer % for all. Cost Basis and Cash Added are worked out from the offers (type a different cash and every offer moves the same; type 0 for an even trade). Transaction History's Edit: a trade finished at the register can be corrected (its cards' details), sales are refunded instead, and every edit notes what changed. The incoming columns start at the shop's widths, and History stays as wide as the trade screen on big monitors. E4C Back Room: the customer's Trade Credit and Store Credit are the credit buttons, and Void Sale moved to the bar under the sale.",
+    "date": "2026-12-06"
   },
   "store": {
-    "version": "2.52.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.52.0/E4C-Back-Room-2.52.0.exe",
-    "sha256": "1fdd85673bd8c74ba3b2f8c435c8a296295c5c65fb764402c39362fa233b361a",
-    "size": 112573894,
-    "notes": "E4C Back Room: a sale worked out on the trade tab and paid at the register can now be refunded like any register sale. The register has a Round button: tickets are exact to start with, and Round takes the total to the nearest dollar when the customer agrees (Settings, Shop: Round every ticket automatically does it every time instead).",
-    "date": "2026-12-05"
+    "version": "2.53.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.53.0/E4C-Back-Room-2.53.0.exe",
+    "sha256": "2260dbeb82ce2d2ec6e2a2c2b966abb7184b6d7f92dd54010b8956faed70afc8",
+    "size": 112588221,
+    "notes": "Offer percentages: each incoming card gets an Offer % of its Market Value and an Offer Value, with Offer % for all. Cost Basis and Cash Added are worked out from the offers (type a different cash and every offer moves the same; type 0 for an even trade). Transaction History's Edit: a trade finished at the register can be corrected (its cards' details), sales are refunded instead, and every edit notes what changed. The incoming columns start at the shop's widths, and History stays as wide as the trade screen on big monitors. E4C Back Room: the customer's Trade Credit and Store Credit are the credit buttons, and Void Sale moved to the bar under the sale.",
+    "date": "2026-12-06"
   }
 }
