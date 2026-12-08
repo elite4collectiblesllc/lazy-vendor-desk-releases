@@ -32,19 +32,19 @@
     "phone": "0.49.0"
   },
   "desktop": {
-    "version": "2.55.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.55.0/Elite-4-Lazy-Vendor-Desk-2.55.0.exe",
-    "sha256": "49433bb5dc362bf720f3102d74c84c8f8407b1c9f9871cfe1373aaa5a8fa2062",
-    "size": 112683254,
-    "notes": "E4C Back Room: a card fee on credit cards (Settings → Shop → Card fee). The card reader reads the card first: a debit or prepaid card is charged as it is; a credit card's fee is shown and the cashier asks the customer before charging (Charge, Another Card or Pay Another Way). The fee has its own line on the receipt, isn't taxed, and refunds and trade returns give back its share. Every computer needs this version to keep saving to the shop's cloud.",
-    "date": "2026-12-06"
+    "version": "2.56.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.56.0/Elite-4-Lazy-Vendor-Desk-2.56.0.exe",
+    "sha256": "8cbac5aa7bc66e9882cbe60ea821b489f53b8d48ae39cf480123ca57a8a54178",
+    "size": 112684506,
+    "notes": "E4C Back Room's register now shows what a credit card comes to before you press Card: under the Total (and in the Split Payment box), \"With a Credit Card\" with the card fee, and \"Debit Cards No Fee\". The Card button reads \"Credit Cards +2.7%\".",
+    "date": "2026-12-08"
   },
   "store": {
-    "version": "2.55.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.55.0/E4C-Back-Room-2.55.0.exe",
-    "sha256": "3ba1d79fa6a6580762df7fde1741ed9517a208b10824ce1d1b184b4da507f076",
-    "size": 112621051,
-    "notes": "E4C Back Room: a card fee on credit cards (Settings → Shop → Card fee). The card reader reads the card first: a debit or prepaid card is charged as it is; a credit card's fee is shown and the cashier asks the customer before charging (Charge, Another Card or Pay Another Way). The fee has its own line on the receipt, isn't taxed, and refunds and trade returns give back its share. Every computer needs this version to keep saving to the shop's cloud.",
-    "date": "2026-12-06"
+    "version": "2.56.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.56.0/E4C-Back-Room-2.56.0.exe",
+    "sha256": "41c9a62c5655e7e02c3e05d93a914e63b159e60fe91f6443a1b648f975fbb2e3",
+    "size": 112621188,
+    "notes": "E4C Back Room's register now shows what a credit card comes to before you press Card: under the Total (and in the Split Payment box), \"With a Credit Card\" with the card fee, and \"Debit Cards No Fee\". The Card button reads \"Credit Cards +2.7%\".",
+    "date": "2026-12-08"
   }
 }
