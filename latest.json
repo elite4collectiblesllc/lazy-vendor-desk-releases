@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.50.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.50.0/lvd-web-0.50.0.zip",
-      "sha256": "51bd8a333b7302a30f37308183fc15df9a5a49544cd41bcb0f4a6ee9a6b02d01",
+      "version": "0.51.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.51.0/lvd-web-0.51.0.zip",
+      "sha256": "e503ac5c95151378608f9bb2f74b6166276cb658d139bae4126b109b70905d91",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "E4C Back Room: a card fee on credit cards (Settings → Shop → Card fee). The card reader reads the card first: a debit or prepaid card is charged as it is; a credit card's fee is shown and the cashier asks the customer before charging (Charge, Another Card or Pay Another Way). The fee has its own line on the receipt, isn't taxed, and refunds and trade returns give back its share. Every computer needs this version to keep saving to the shop's cloud.",
-      "date": "2026-12-06"
+      "notes": "E4C Back Room's register lock is now a full, dark screen like a phone's lock screen (the time, a circle for each person, a round keypad), so nothing of the sale shows while it's locked. A split payment left on a sale whose items all come off is taken off, with a note to give it back. Owners can rename the shop (Settings → Phones & Cloud on a computer, Settings → Shop on a phone), and anyone can change their password (Phones & Cloud, or Settings → Your Sign-In on a phone).",
+      "date": "2026-12-08"
     },
     "ios": {
       "version": "0.19.1",
@@ -32,19 +32,19 @@
     "phone": "0.49.0"
   },
   "desktop": {
-    "version": "2.56.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.56.0/Elite-4-Lazy-Vendor-Desk-2.56.0.exe",
-    "sha256": "8cbac5aa7bc66e9882cbe60ea821b489f53b8d48ae39cf480123ca57a8a54178",
-    "size": 112684506,
-    "notes": "E4C Back Room's register now shows what a credit card comes to before you press Card: under the Total (and in the Split Payment box), \"With a Credit Card\" with the card fee, and \"Debit Cards No Fee\". The Card button reads \"Credit Cards +2.7%\".",
+    "version": "2.58.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.58.0/Elite-4-Lazy-Vendor-Desk-2.58.0.exe",
+    "sha256": "f119f1f62dc27fdcf62c9ea59e3b71cf92a4cc3a1703d0b269f618eacba072f4",
+    "size": 112686778,
+    "notes": "E4C Back Room's register lock is now a full, dark screen like a phone's lock screen (the time, a circle for each person, a round keypad), so nothing of the sale shows while it's locked. A split payment left on a sale whose items all come off is taken off, with a note to give it back. Owners can rename the shop (Settings → Phones & Cloud on a computer, Settings → Shop on a phone), and anyone can change their password (Phones & Cloud, or Settings → Your Sign-In on a phone).",
     "date": "2026-12-08"
   },
   "store": {
-    "version": "2.56.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.56.0/E4C-Back-Room-2.56.0.exe",
-    "sha256": "41c9a62c5655e7e02c3e05d93a914e63b159e60fe91f6443a1b648f975fbb2e3",
-    "size": 112621188,
-    "notes": "E4C Back Room's register now shows what a credit card comes to before you press Card: under the Total (and in the Split Payment box), \"With a Credit Card\" with the card fee, and \"Debit Cards No Fee\". The Card button reads \"Credit Cards +2.7%\".",
+    "version": "2.58.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.58.0/E4C-Back-Room-2.58.0.exe",
+    "sha256": "c450e75630d0ab5880297ff4c74cee981ec1fea92e5f21e940c587a40a0b04d1",
+    "size": 112634851,
+    "notes": "E4C Back Room's register lock is now a full, dark screen like a phone's lock screen (the time, a circle for each person, a round keypad), so nothing of the sale shows while it's locked. A split payment left on a sale whose items all come off is taken off, with a note to give it back. Owners can rename the shop (Settings → Phones & Cloud on a computer, Settings → Shop on a phone), and anyone can change their password (Phones & Cloud, or Settings → Your Sign-In on a phone).",
     "date": "2026-12-08"
   }
 }
