@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.60.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.60.0/Elite-4-Lazy-Vendor-Desk-2.60.0.exe",
-    "sha256": "26ea0d4a0860346aca76032dbd1436ec26b09d5462a148c9cf8cf70b5fdd8f15",
-    "size": 112708327,
-    "notes": "Gift cards at E4C Back Room: sell them on the receipt printer, take them as payment, cash out $5 or less, refund onto a gift card. Send a Bill from a customer's page and Ring It Up at the register. Park Sale. The separate copy's red tag can be turned off. Both programs open full size. Phones show gift card sales in History.",
+    "version": "2.60.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.60.1/Elite-4-Lazy-Vendor-Desk-2.60.1.exe",
+    "sha256": "f9828020c6d20e5a5e4bcd047d67e3bd11630a691a1f869fdc2ffe084b183be3",
+    "size": 112709380,
+    "notes": "Gift cards: when a card can pay and be cashed out, every button shows in full (the pay button gets its own row). Bills and gift cards are written with capitals (Open Bill, Service Fee, Due, No Tax).",
     "date": "2026-12-10"
   },
   "store": {
-    "version": "2.60.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.60.0/E4C-Back-Room-2.60.0.exe",
-    "sha256": "50393e6b52a4d1c1b12d5847a6ff609ba9ddc32e0ef8d11940606b72683e3ad1",
-    "size": 112648031,
-    "notes": "Gift cards at E4C Back Room: sell them on the receipt printer, take them as payment, cash out $5 or less, refund onto a gift card. Send a Bill from a customer's page and Ring It Up at the register. Park Sale. The separate copy's red tag can be turned off. Both programs open full size. Phones show gift card sales in History.",
+    "version": "2.60.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.60.1/E4C-Back-Room-2.60.1.exe",
+    "sha256": "114f99fd9d56e34e246e41171593db3de04791fbcfcc20b2d4535f465028b6e3",
+    "size": 112650736,
+    "notes": "Gift cards: when a card can pay and be cashed out, every button shows in full (the pay button gets its own row). Bills and gift cards are written with capitals (Open Bill, Service Fee, Due, No Tax).",
     "date": "2026-12-10"
   }
 }
