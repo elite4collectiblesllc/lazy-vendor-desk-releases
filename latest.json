@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.51.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.51.0/lvd-web-0.51.0.zip",
-      "sha256": "e503ac5c95151378608f9bb2f74b6166276cb658d139bae4126b109b70905d91",
+      "version": "0.52.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.52.0/lvd-web-0.52.0.zip",
+      "sha256": "31fcc695d01484d6b2d8364157c294f1aef3d2f887dd067f36e3fe54ac6c3041",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "E4C Back Room's register lock is now a full, dark screen like a phone's lock screen (the time, a circle for each person, a round keypad), so nothing of the sale shows while it's locked. A split payment left on a sale whose items all come off is taken off, with a note to give it back. Owners can rename the shop (Settings → Phones & Cloud on a computer, Settings → Shop on a phone), and anyone can change their password (Phones & Cloud, or Settings → Your Sign-In on a phone).",
-      "date": "2026-12-08"
+      "notes": "Gift cards at E4C Back Room: sell them on the receipt printer, take them as payment, cash out $5 or less, refund onto a gift card. Send a Bill from a customer's page and Ring It Up at the register. Park Sale. The separate copy's red tag can be turned off. Both programs open full size. Phones show gift card sales in History.",
+      "date": "2026-12-10"
     },
     "ios": {
       "version": "0.19.1",
@@ -28,23 +28,23 @@
     }
   },
   "minimum": {
-    "desktop": "2.55.0",
-    "phone": "0.49.0"
+    "desktop": "2.60.0",
+    "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.58.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.58.0/Elite-4-Lazy-Vendor-Desk-2.58.0.exe",
-    "sha256": "f119f1f62dc27fdcf62c9ea59e3b71cf92a4cc3a1703d0b269f618eacba072f4",
-    "size": 112686778,
-    "notes": "E4C Back Room's register lock is now a full, dark screen like a phone's lock screen (the time, a circle for each person, a round keypad), so nothing of the sale shows while it's locked. A split payment left on a sale whose items all come off is taken off, with a note to give it back. Owners can rename the shop (Settings → Phones & Cloud on a computer, Settings → Shop on a phone), and anyone can change their password (Phones & Cloud, or Settings → Your Sign-In on a phone).",
-    "date": "2026-12-08"
+    "version": "2.60.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.60.0/Elite-4-Lazy-Vendor-Desk-2.60.0.exe",
+    "sha256": "26ea0d4a0860346aca76032dbd1436ec26b09d5462a148c9cf8cf70b5fdd8f15",
+    "size": 112708327,
+    "notes": "Gift cards at E4C Back Room: sell them on the receipt printer, take them as payment, cash out $5 or less, refund onto a gift card. Send a Bill from a customer's page and Ring It Up at the register. Park Sale. The separate copy's red tag can be turned off. Both programs open full size. Phones show gift card sales in History.",
+    "date": "2026-12-10"
   },
   "store": {
-    "version": "2.58.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.58.0/E4C-Back-Room-2.58.0.exe",
-    "sha256": "c450e75630d0ab5880297ff4c74cee981ec1fea92e5f21e940c587a40a0b04d1",
-    "size": 112634851,
-    "notes": "E4C Back Room's register lock is now a full, dark screen like a phone's lock screen (the time, a circle for each person, a round keypad), so nothing of the sale shows while it's locked. A split payment left on a sale whose items all come off is taken off, with a note to give it back. Owners can rename the shop (Settings → Phones & Cloud on a computer, Settings → Shop on a phone), and anyone can change their password (Phones & Cloud, or Settings → Your Sign-In on a phone).",
-    "date": "2026-12-08"
+    "version": "2.60.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.60.0/E4C-Back-Room-2.60.0.exe",
+    "sha256": "50393e6b52a4d1c1b12d5847a6ff609ba9ddc32e0ef8d11940606b72683e3ad1",
+    "size": 112648031,
+    "notes": "Gift cards at E4C Back Room: sell them on the receipt printer, take them as payment, cash out $5 or less, refund onto a gift card. Send a Bill from a customer's page and Ring It Up at the register. Park Sale. The separate copy's red tag can be turned off. Both programs open full size. Phones show gift card sales in History.",
+    "date": "2026-12-10"
   }
 }
