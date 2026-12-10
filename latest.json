@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.52.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.52.0/lvd-web-0.52.0.zip",
-      "sha256": "31fcc695d01484d6b2d8364157c294f1aef3d2f887dd067f36e3fe54ac6c3041",
+      "version": "0.53.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.53.0/lvd-web-0.53.0.zip",
+      "sha256": "1989343d62d10c76f3c0470a0b907c639621317ceb0571813668c16cbaa2b94e",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Gift cards at E4C Back Room: sell them on the receipt printer, take them as payment, cash out $5 or less, refund onto a gift card. Send a Bill from a customer's page and Ring It Up at the register. Park Sale. The separate copy's red tag can be turned off. Both programs open full size. Phones show gift card sales in History.",
+      "notes": "The card reader shows the sale as it's rung up: each item, the tax and the total (Settings → Card Reader → Show the Sale on the Reader). Settings, buttons and short hints are written with capitals. The register shows the shop's Quick Items and tax as soon as its settings come in.",
       "date": "2026-12-10"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.60.2",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.60.2/Elite-4-Lazy-Vendor-Desk-2.60.2.exe",
-    "sha256": "cd9e60b74ab8a8dabd576a9471bc420321b8a27ccb0f66f0e52b6c4ae707823e",
-    "size": 112711317,
-    "notes": "E4C Back Room: Quick Items, the sales tax and the employee lock show on the register as soon as it starts (before, Quick Items could say None Yet until Settings was opened). Changes made at another register show up right away.",
+    "version": "2.61.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.61.0/Elite-4-Lazy-Vendor-Desk-2.61.0.exe",
+    "sha256": "248171ad151f46d311227bfb07f79d59f9065070e4c07377965deafe10cf9c8a",
+    "size": 112717591,
+    "notes": "The card reader shows the sale as it's rung up: each item, the tax and the total (Settings → Card Reader → Show the Sale on the Reader). Settings, buttons and short hints are written with capitals. The register shows the shop's Quick Items and tax as soon as its settings come in.",
     "date": "2026-12-10"
   },
   "store": {
-    "version": "2.60.2",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.60.2/E4C-Back-Room-2.60.2.exe",
-    "sha256": "a2e0c13f0bbde11ed939e0cd7619da9b44f650838378dc7c6f8608710f1aef61",
-    "size": 112648148,
-    "notes": "E4C Back Room: Quick Items, the sales tax and the employee lock show on the register as soon as it starts (before, Quick Items could say None Yet until Settings was opened). Changes made at another register show up right away.",
+    "version": "2.61.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.61.0/E4C-Back-Room-2.61.0.exe",
+    "sha256": "ec80ea78f165405b3ef7e46352bae0286a379aef2e8ea120391d1befcbc8bf01",
+    "size": 112649164,
+    "notes": "The card reader shows the sale as it's rung up: each item, the tax and the total (Settings → Card Reader → Show the Sale on the Reader). Settings, buttons and short hints are written with capitals. The register shows the shop's Quick Items and tax as soon as its settings come in.",
     "date": "2026-12-10"
   }
 }
