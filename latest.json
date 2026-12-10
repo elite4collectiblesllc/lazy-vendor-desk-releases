@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.60.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.60.1/Elite-4-Lazy-Vendor-Desk-2.60.1.exe",
-    "sha256": "f9828020c6d20e5a5e4bcd047d67e3bd11630a691a1f869fdc2ffe084b183be3",
-    "size": 112709380,
-    "notes": "Gift cards: when a card can pay and be cashed out, every button shows in full (the pay button gets its own row). Bills and gift cards are written with capitals (Open Bill, Service Fee, Due, No Tax).",
+    "version": "2.60.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.60.2/Elite-4-Lazy-Vendor-Desk-2.60.2.exe",
+    "sha256": "cd9e60b74ab8a8dabd576a9471bc420321b8a27ccb0f66f0e52b6c4ae707823e",
+    "size": 112711317,
+    "notes": "E4C Back Room: Quick Items, the sales tax and the employee lock show on the register as soon as it starts (before, Quick Items could say None Yet until Settings was opened). Changes made at another register show up right away.",
     "date": "2026-12-10"
   },
   "store": {
-    "version": "2.60.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.60.1/E4C-Back-Room-2.60.1.exe",
-    "sha256": "114f99fd9d56e34e246e41171593db3de04791fbcfcc20b2d4535f465028b6e3",
-    "size": 112650736,
-    "notes": "Gift cards: when a card can pay and be cashed out, every button shows in full (the pay button gets its own row). Bills and gift cards are written with capitals (Open Bill, Service Fee, Due, No Tax).",
+    "version": "2.60.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.60.2/E4C-Back-Room-2.60.2.exe",
+    "sha256": "a2e0c13f0bbde11ed939e0cd7619da9b44f650838378dc7c6f8608710f1aef61",
+    "size": 112648148,
+    "notes": "E4C Back Room: Quick Items, the sales tax and the employee lock show on the register as soon as it starts (before, Quick Items could say None Yet until Settings was opened). Changes made at another register show up right away.",
     "date": "2026-12-10"
   }
 }
