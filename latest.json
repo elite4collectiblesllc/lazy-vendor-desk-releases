@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.53.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.53.0/lvd-web-0.53.0.zip",
-      "sha256": "1989343d62d10c76f3c0470a0b907c639621317ceb0571813668c16cbaa2b94e",
+      "version": "0.54.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.54.0/lvd-web-0.54.0.zip",
+      "sha256": "6fc0032209a91204cd4071a8c1d1e1d9b2b76941f878242141d8a604318e74a0",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "The card reader shows the sale as it's rung up: each item, the tax and the total (Settings → Card Reader → Show the Sale on the Reader). Settings, buttons and short hints are written with capitals. The register shows the shop's Quick Items and tax as soon as its settings come in.",
-      "date": "2026-12-10"
+      "notes": "Instinct, for Elite 4 Collectibles' own shop: deals Instinct records come in as violet Sticky Notes only the person who sent them sees, with Send to Shop, Take Back, a band showing what to check, Pick One for a best match, and Via Instinct in Transaction History. Settings → Instinct makes each person's private link.",
+      "date": "2026-12-11"
     },
     "ios": {
       "version": "0.19.1",
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.61.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.61.0/Elite-4-Lazy-Vendor-Desk-2.61.0.exe",
-    "sha256": "248171ad151f46d311227bfb07f79d59f9065070e4c07377965deafe10cf9c8a",
-    "size": 112717591,
-    "notes": "The card reader shows the sale as it's rung up: each item, the tax and the total (Settings → Card Reader → Show the Sale on the Reader). Settings, buttons and short hints are written with capitals. The register shows the shop's Quick Items and tax as soon as its settings come in.",
-    "date": "2026-12-10"
+    "version": "2.62.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.62.0/Elite-4-Lazy-Vendor-Desk-2.62.0.exe",
+    "sha256": "025ca9446d93b8555fa7abe0188c3d177bf9d0a3c9ccaba1c7e2292a699f862e",
+    "size": 112717102,
+    "notes": "Instinct, for Elite 4 Collectibles' own shop: deals Instinct records come in as violet Sticky Notes only the person who sent them sees, with Send to Shop, Take Back, a band showing what to check, Pick One for a best match, and Via Instinct in Transaction History. Settings → Instinct makes each person's private link.",
+    "date": "2026-12-11"
   },
   "store": {
-    "version": "2.61.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.61.0/E4C-Back-Room-2.61.0.exe",
-    "sha256": "ec80ea78f165405b3ef7e46352bae0286a379aef2e8ea120391d1befcbc8bf01",
-    "size": 112649164,
-    "notes": "The card reader shows the sale as it's rung up: each item, the tax and the total (Settings → Card Reader → Show the Sale on the Reader). Settings, buttons and short hints are written with capitals. The register shows the shop's Quick Items and tax as soon as its settings come in.",
-    "date": "2026-12-10"
+    "version": "2.62.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.62.0/E4C-Back-Room-2.62.0.exe",
+    "sha256": "70ae1f8539e2ef2a50875918faac06139a35bc46ef955d3bd46e788baca368d1",
+    "size": 112658321,
+    "notes": "Instinct, for Elite 4 Collectibles' own shop: deals Instinct records come in as violet Sticky Notes only the person who sent them sees, with Send to Shop, Take Back, a band showing what to check, Pick One for a best match, and Via Instinct in Transaction History. Settings → Instinct makes each person's private link.",
+    "date": "2026-12-11"
   }
 }
