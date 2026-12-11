@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.54.3",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.54.3/lvd-web-0.54.3.zip",
-      "sha256": "5c040109ca10992d354e614e6e497b348ccbd837ec594a590d24541729568d58",
+      "version": "0.55.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.55.0/lvd-web-0.55.0.zip",
+      "sha256": "98ff9489e5c5064f63e877726dee72278724ebcbed8ab2604e27841995092cf4",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Settings → Instinct has a Sticky Note Record: every note made, opened, deleted, sent to the shop or taken back, with the phone or computer that did it. Back Room now says when an Instinct note is kept for someone who isn't signed in at the register.",
+      "notes": "Scanned cards and TCGplayer uploads now read \"Name - number/total\" (like \"Mewtwo - 022/106\"); slabs stay as before. When the card scanner leaves out a set's total, it's filled in from a card database. Settings → Instinct: Hide the Record and a small Refresh while the record is open.",
       "date": "2026-12-11"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.62.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.62.3/Elite-4-Lazy-Vendor-Desk-2.62.3.exe",
-    "sha256": "e0bc2382550cacf007315e8728df6f713c42a04ce6a009e7b2e3815fb7e60c32",
-    "size": 112719930,
-    "notes": "Settings → Instinct has a Sticky Note Record: every note made, opened, deleted, sent to the shop or taken back, with the phone or computer that did it. Back Room now says when an Instinct note is kept for someone who isn't signed in at the register.",
+    "version": "2.63.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.63.0/Elite-4-Lazy-Vendor-Desk-2.63.0.exe",
+    "sha256": "023740c1197bdbf25cbe31458fcd098f73268dcf32f3e840c9279d3fdc881dab",
+    "size": 112721216,
+    "notes": "Scanned cards and TCGplayer uploads now read \"Name - number/total\" (like \"Mewtwo - 022/106\"); slabs stay as before. When the card scanner leaves out a set's total, it's filled in from a card database. Settings → Instinct: Hide the Record and a small Refresh while the record is open.",
     "date": "2026-12-11"
   },
   "store": {
-    "version": "2.62.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.62.3/E4C-Back-Room-2.62.3.exe",
-    "sha256": "b429d818de3b56ba6f7b4808b60cbf90f885cda66e1da84893fdd17552e071ee",
-    "size": 112658510,
-    "notes": "Settings → Instinct has a Sticky Note Record: every note made, opened, deleted, sent to the shop or taken back, with the phone or computer that did it. Back Room now says when an Instinct note is kept for someone who isn't signed in at the register.",
+    "version": "2.63.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.63.0/E4C-Back-Room-2.63.0.exe",
+    "sha256": "1c6f38160de7886077445a7f4c996b720d48cb09564fcd9b4dc8439084e0cf1a",
+    "size": 112661650,
+    "notes": "Scanned cards and TCGplayer uploads now read \"Name - number/total\" (like \"Mewtwo - 022/106\"); slabs stay as before. When the card scanner leaves out a set's total, it's filled in from a card database. Settings → Instinct: Hide the Record and a small Refresh while the record is open.",
     "date": "2026-12-11"
   }
 }
