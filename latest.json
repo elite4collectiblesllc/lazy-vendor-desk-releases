@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.54.2",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.54.2/lvd-web-0.54.2.zip",
-      "sha256": "a7386954d8f808d72327bf5ede3d228a10365895a291e2ae28d67e5bb8599d8b",
+      "version": "0.54.3",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.54.3/lvd-web-0.54.3.zip",
+      "sha256": "5c040109ca10992d354e614e6e497b348ccbd837ec594a590d24541729568d58",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "On the register, a trade's Going Out items now show the Product ID first, then the item. On the phone, a red note above a button no longer sits right on it.",
+      "notes": "Settings → Instinct has a Sticky Note Record: every note made, opened, deleted, sent to the shop or taken back, with the phone or computer that did it. Back Room now says when an Instinct note is kept for someone who isn't signed in at the register.",
       "date": "2026-12-11"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.62.2",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.62.2/Elite-4-Lazy-Vendor-Desk-2.62.2.exe",
-    "sha256": "c6203eef5dfbdb857c951f18323b095b464afd35589747c1477dd3a4f1c6e535",
-    "size": 112718681,
-    "notes": "On the register, a trade's Going Out items now show the Product ID first, then the item. On the phone, a red note above a button no longer sits right on it.",
+    "version": "2.62.3",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.62.3/Elite-4-Lazy-Vendor-Desk-2.62.3.exe",
+    "sha256": "e0bc2382550cacf007315e8728df6f713c42a04ce6a009e7b2e3815fb7e60c32",
+    "size": 112719930,
+    "notes": "Settings → Instinct has a Sticky Note Record: every note made, opened, deleted, sent to the shop or taken back, with the phone or computer that did it. Back Room now says when an Instinct note is kept for someone who isn't signed in at the register.",
     "date": "2026-12-11"
   },
   "store": {
-    "version": "2.62.2",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.62.2/E4C-Back-Room-2.62.2.exe",
-    "sha256": "86e0598869198b0c6a8f32ae26bce44e69304521f4a7cc9104201f0dee6f2f38",
-    "size": 112656694,
-    "notes": "On the register, a trade's Going Out items now show the Product ID first, then the item. On the phone, a red note above a button no longer sits right on it.",
+    "version": "2.62.3",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.62.3/E4C-Back-Room-2.62.3.exe",
+    "sha256": "b429d818de3b56ba6f7b4808b60cbf90f885cda66e1da84893fdd17552e071ee",
+    "size": 112658510,
+    "notes": "Settings → Instinct has a Sticky Note Record: every note made, opened, deleted, sent to the shop or taken back, with the phone or computer that did it. Back Room now says when an Instinct note is kept for someone who isn't signed in at the register.",
     "date": "2026-12-11"
   }
 }
