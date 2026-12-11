@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.54.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.54.1/lvd-web-0.54.1.zip",
-      "sha256": "bf0b93c5da2ba6a108fbd67877e3fab85fb11c4864861444b61ae2f586350cb5",
+      "version": "0.54.2",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.54.2/lvd-web-0.54.2.zip",
+      "sha256": "a7386954d8f808d72327bf5ede3d228a10365895a291e2ae28d67e5bb8599d8b",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "When Complete Transaction or Send to Register is grey, a short red line under it now says what's missing, like Missing Market Price: 10022900. The phone shows the same words when Complete is pressed too early.",
+      "notes": "On the register, a trade's Going Out items now show the Product ID first, then the item. On the phone, a red note above a button no longer sits right on it.",
       "date": "2026-12-11"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.62.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.62.1/Elite-4-Lazy-Vendor-Desk-2.62.1.exe",
-    "sha256": "91c37914002eeca9b709cbbc077a6b4053d82e73a1075f620fd9f1f78767727c",
-    "size": 112720838,
-    "notes": "When Complete Transaction or Send to Register is grey, a short red line under it now says what's missing, like Missing Market Price: 10022900. The phone shows the same words when Complete is pressed too early.",
+    "version": "2.62.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.62.2/Elite-4-Lazy-Vendor-Desk-2.62.2.exe",
+    "sha256": "c6203eef5dfbdb857c951f18323b095b464afd35589747c1477dd3a4f1c6e535",
+    "size": 112718681,
+    "notes": "On the register, a trade's Going Out items now show the Product ID first, then the item. On the phone, a red note above a button no longer sits right on it.",
     "date": "2026-12-11"
   },
   "store": {
-    "version": "2.62.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.62.1/E4C-Back-Room-2.62.1.exe",
-    "sha256": "d6cdeffd72538ee9061c46a29387c4732811c0c980d89eced5b86421d66f78db",
-    "size": 112657260,
-    "notes": "When Complete Transaction or Send to Register is grey, a short red line under it now says what's missing, like Missing Market Price: 10022900. The phone shows the same words when Complete is pressed too early.",
+    "version": "2.62.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.62.2/E4C-Back-Room-2.62.2.exe",
+    "sha256": "86e0598869198b0c6a8f32ae26bce44e69304521f4a7cc9104201f0dee6f2f38",
+    "size": 112656694,
+    "notes": "On the register, a trade's Going Out items now show the Product ID first, then the item. On the phone, a red note above a button no longer sits right on it.",
     "date": "2026-12-11"
   }
 }
