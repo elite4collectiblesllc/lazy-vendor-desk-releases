@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.55.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.55.0/lvd-web-0.55.0.zip",
-      "sha256": "98ff9489e5c5064f63e877726dee72278724ebcbed8ab2604e27841995092cf4",
+      "version": "0.56.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.56.0/lvd-web-0.56.0.zip",
+      "sha256": "13a362d1956daf5143ded2b4ae5c59100f0406783415742fef3dad8dd7130172",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Scanned cards and TCGplayer uploads now read \"Name - number/total\" (like \"Mewtwo - 022/106\"); slabs stay as before. When the card scanner leaves out a set's total, it's filled in from a card database. Settings → Instinct: Hide the Record and a small Refresh while the record is open.",
+      "notes": "Scan Cards: each card has its own Con/Grade/Sealed chips (tap the picked one again to clear it), and Set All above the list sets every card at once.",
       "date": "2026-12-11"
     },
     "ios": {
