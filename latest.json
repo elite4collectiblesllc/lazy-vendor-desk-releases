@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.56.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.56.1/lvd-web-0.56.1.zip",
-      "sha256": "ac7adf952fe3376c61db33e7b763ff4765c31ebc54fb1f282ab52e6b56e8ed61",
+      "version": "0.57.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.57.0/lvd-web-0.57.0.zip",
+      "sha256": "e2a3f7ee1aae2fde156746d4d86dafe462421a93bed7eb76b9648a2fc7e5b4f3",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Settings: the Shop buttons (Refresh Everything, Switch Shop, Rename Shop) read on one line each.",
-      "date": "2026-12-16"
+      "notes": "Instinct notes: a Back to Sticky Notes button puts an opened note back on the list as it was (its name and code, no questions). Send to Shop keeps them too.",
+      "date": "2026-12-17"
     },
     "ios": {
       "version": "0.19.1",
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.64.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.64.0/Elite-4-Lazy-Vendor-Desk-2.64.0.exe",
-    "sha256": "015ddd30dfd990dc41d12ab4df1125d48513fa4da1d64d6d2b8276799e1563b6",
-    "size": 112727464,
-    "notes": "E4C Back Room: Settings → Shop → Next Product ID sets where new items' Product IDs start (owners only; never at or below one already in use).",
-    "date": "2026-12-16"
+    "version": "2.65.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.65.0/Elite-4-Lazy-Vendor-Desk-2.65.0.exe",
+    "sha256": "e4fb6c8eef6a8f760c8285cea539a1f706f5033a1ebc59ad03cbe68488547013",
+    "size": 112729986,
+    "notes": "Instinct notes: a Back to Sticky Notes button puts an opened note back on the list as it was (its name and code, no questions). Send to Shop keeps them too.",
+    "date": "2026-12-17"
   },
   "store": {
-    "version": "2.64.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.64.0/E4C-Back-Room-2.64.0.exe",
-    "sha256": "e54f7c78586d181980e29b48bb1caad528a6c2559bd932c238fd8644e2cbd19b",
-    "size": 112658971,
-    "notes": "E4C Back Room: Settings → Shop → Next Product ID sets where new items' Product IDs start (owners only; never at or below one already in use).",
-    "date": "2026-12-16"
+    "version": "2.65.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.65.0/E4C-Back-Room-2.65.0.exe",
+    "sha256": "55b2dbbaa510615d6eff4f1335b8d02098cbe9d41126cd487059da0dd2086ffe",
+    "size": 112661988,
+    "notes": "Instinct notes: a Back to Sticky Notes button puts an opened note back on the list as it was (its name and code, no questions). Send to Shop keeps them too.",
+    "date": "2026-12-17"
   }
 }
