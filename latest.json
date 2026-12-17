@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.57.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.57.0/lvd-web-0.57.0.zip",
-      "sha256": "e2a3f7ee1aae2fde156746d4d86dafe462421a93bed7eb76b9648a2fc7e5b4f3",
+      "version": "0.57.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.57.1/lvd-web-0.57.1.zip",
+      "sha256": "27df9365b5c87818a0d3b92e07e6b6a4e9a161f44a0e05dcbfc47fe98f2c1a36",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Instinct notes: a Back to Sticky Notes button puts an opened note back on the list as it was (its name and code, no questions). Send to Shop keeps them too.",
+      "notes": "The red highlight in the bottom bar is the same size on every tab.",
       "date": "2026-12-17"
     },
     "ios": {
