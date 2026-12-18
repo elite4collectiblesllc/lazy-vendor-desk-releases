@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.66.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.66.0/Elite-4-Lazy-Vendor-Desk-2.66.0.exe",
-    "sha256": "8503f4b80d1a1b0339418b0016eae8682509085176ee6f7e16304799b6e65574",
-    "size": 112726889,
-    "notes": "Buy/Sell/Trade: Show Offers / Hide Offers hides the Offer % and Offer Value columns when you're not using them, and the trade screen is wider, so Description 1 and 2 have more room. The Booster Packs list no longer repeats the set name.",
+    "version": "2.66.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.66.1/Elite-4-Lazy-Vendor-Desk-2.66.1.exe",
+    "sha256": "9cd1855d71daded4d96c925617331d27f4a6cf363d06454df76d2e2a69832229",
+    "size": 112725975,
+    "notes": "Buy/Sell/Trade: the Incoming list fills its box again on every screen, Sticky Notes and the Trade Summary scroll with the page, and the Sticky Notes box shows just the notes.",
     "date": "2026-12-18"
   },
   "store": {
-    "version": "2.66.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.66.0/E4C-Back-Room-2.66.0.exe",
-    "sha256": "e61615104139582b62c842a11d1ca5d283b380cc7527c46a19d3f3510cec9d90",
-    "size": 112663746,
-    "notes": "Buy/Sell/Trade: Show Offers / Hide Offers hides the Offer % and Offer Value columns when you're not using them, and the trade screen is wider, so Description 1 and 2 have more room. The Booster Packs list no longer repeats the set name.",
+    "version": "2.66.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.66.1/E4C-Back-Room-2.66.1.exe",
+    "sha256": "809841814e7850500ec025992d262984710dc5e0f97435f812a87ce1830d4171",
+    "size": 112666355,
+    "notes": "Buy/Sell/Trade: the Incoming list fills its box again on every screen, Sticky Notes and the Trade Summary scroll with the page, and the Sticky Notes box shows just the notes.",
     "date": "2026-12-18"
   }
 }
