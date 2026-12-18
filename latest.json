@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.65.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.65.0/Elite-4-Lazy-Vendor-Desk-2.65.0.exe",
-    "sha256": "e4fb6c8eef6a8f760c8285cea539a1f706f5033a1ebc59ad03cbe68488547013",
-    "size": 112729986,
-    "notes": "Instinct notes: a Back to Sticky Notes button puts an opened note back on the list as it was (its name and code, no questions). Send to Shop keeps them too.",
-    "date": "2026-12-17"
+    "version": "2.66.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.66.0/Elite-4-Lazy-Vendor-Desk-2.66.0.exe",
+    "sha256": "8503f4b80d1a1b0339418b0016eae8682509085176ee6f7e16304799b6e65574",
+    "size": 112726889,
+    "notes": "Buy/Sell/Trade: Show Offers / Hide Offers hides the Offer % and Offer Value columns when you're not using them, and the trade screen is wider, so Description 1 and 2 have more room. The Booster Packs list no longer repeats the set name.",
+    "date": "2026-12-18"
   },
   "store": {
-    "version": "2.65.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.65.0/E4C-Back-Room-2.65.0.exe",
-    "sha256": "55b2dbbaa510615d6eff4f1335b8d02098cbe9d41126cd487059da0dd2086ffe",
-    "size": 112661988,
-    "notes": "Instinct notes: a Back to Sticky Notes button puts an opened note back on the list as it was (its name and code, no questions). Send to Shop keeps them too.",
-    "date": "2026-12-17"
+    "version": "2.66.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.66.0/E4C-Back-Room-2.66.0.exe",
+    "sha256": "e61615104139582b62c842a11d1ca5d283b380cc7527c46a19d3f3510cec9d90",
+    "size": 112663746,
+    "notes": "Buy/Sell/Trade: Show Offers / Hide Offers hides the Offer % and Offer Value columns when you're not using them, and the trade screen is wider, so Description 1 and 2 have more room. The Booster Packs list no longer repeats the set name.",
+    "date": "2026-12-18"
   }
 }
