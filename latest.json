@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.57.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.57.1/lvd-web-0.57.1.zip",
-      "sha256": "27df9365b5c87818a0d3b92e07e6b6a4e9a161f44a0e05dcbfc47fe98f2c1a36",
+      "version": "0.57.2",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.57.2/lvd-web-0.57.2.zip",
+      "sha256": "2ab0786571e5049988b35a147cab89362e8e2fc7b556b6356981c58d74b489d3",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "The red highlight in the bottom bar is the same size on every tab.",
-      "date": "2026-12-17"
+      "notes": "The Offer Value box on each incoming card fits big amounts (like $2,027.97) on every phone.",
+      "date": "2026-12-19"
     },
     "ios": {
       "version": "0.19.1",
