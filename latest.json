@@ -32,40 +32,24 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.67.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.67.1/Elite-4-Lazy-Vendor-Desk-2.67.1.exe",
-    "sha256": "ed0018232fc48d2edaf758232b8ac55c560380431efccec227156d2ea88ae803",
-    "size": 112727474,
-    "notes": "Test versions now go only to Elite 4 Collectibles' own Test Shop (the Test Shop box is gone). Phones & Cloud now says when a sign-in isn't part of the computer's shop any more.",
+    "version": "2.69.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.69.0/Elite-4-Lazy-Vendor-Desk-2.69.0.exe",
+    "sha256": "649b9de7a2074c6c405426327471227c5ac4f45c0640bebba9cb487808464209",
+    "size": 112740390,
+    "notes": "Inventory Manager → Import: add a whole inventory at once from a filled-in template or a Celerant export, with Undo (owners only). E4C Back Room: one receipt printer and cash drawer for several registers (Settings → Receipt), and the register's lock shows the right names when the program opens.",
     "date": "2026-12-20"
   },
   "store": {
-    "version": "2.67.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.67.1/E4C-Back-Room-2.67.1.exe",
-    "sha256": "d86649e5615046e2db1f38ac0134e0b3ea82327991a5c4cf94dbc173d6ea5e73",
-    "size": 112669053,
-    "notes": "Test versions now go only to Elite 4 Collectibles' own Test Shop (the Test Shop box is gone). Phones & Cloud now says when a sign-in isn't part of the computer's shop any more.",
+    "version": "2.69.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.69.0/E4C-Back-Room-2.69.0.exe",
+    "sha256": "92f0df9e7b8d2be75d64803366d2734ca69a20b85a8a335f9862cb9a3855a70b",
+    "size": 112676639,
+    "notes": "Inventory Manager → Import: add a whole inventory at once from a filled-in template or a Celerant export, with Undo (owners only). E4C Back Room: one receipt printer and cash drawer for several registers (Settings → Receipt), and the register's lock shows the right names when the program opens.",
     "date": "2026-12-20"
   },
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ],
-    "desktop": {
-      "version": "2.68.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.68.0/Elite-4-Lazy-Vendor-Desk-2.68.0.exe",
-      "sha256": "3315cb4fe0699c093861d8cef67df564a6ea96822e5c711f8cf4abfab99fbbc1",
-      "size": 112737014,
-      "notes": "Inventory Manager → Import: add a whole inventory at once from a filled-in template or a Celerant export, with Undo the Last Import (owners only).",
-      "date": "2026-12-20"
-    },
-    "store": {
-      "version": "2.68.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.68.0/E4C-Back-Room-2.68.0.exe",
-      "sha256": "2cd8584b511a910e0b68efb7e596daa3da0a33641fd6d41e4e86d2ff68d4fdc9",
-      "size": 112678380,
-      "notes": "Inventory Manager → Import: add a whole inventory at once from a filled-in template or a Celerant export, with Undo the Last Import (owners only).",
-      "date": "2026-12-20"
-    }
+    ]
   }
 }
