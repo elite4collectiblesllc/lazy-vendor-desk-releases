@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.58.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.58.0/lvd-web-0.58.0.zip",
-      "sha256": "e5f94ecce53a6ba70a404e53666d4c28a907cf98fe134288c78941506a4a9f74",
+      "version": "0.58.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.58.1/lvd-web-0.58.1.zip",
+      "sha256": "ca96259a5426f08ea2a28be59794c73223aca21d2c439c4c6f37a30e621e27ed",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Test Shop: an owner can tick Test Shop: New Versions Come Here First (Phones & Cloud, or the phone's Settings → Shop), and that shop's phones and computers get each new version first. Also two hints taken off the register and the Trade Summary.",
+      "notes": "Test versions now go only to Elite 4 Collectibles' own Test Shop (the Test Shop box is gone). Phones & Cloud now says when a sign-in isn't part of the computer's shop any more.",
       "date": "2026-12-20"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.67.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.67.0/Elite-4-Lazy-Vendor-Desk-2.67.0.exe",
-    "sha256": "9b529d70c09c6c0de0c8bd7c8351777f85375e2556f0d2c6ea8a985b5d1622c0",
-    "size": 112728023,
-    "notes": "Test Shop: an owner can tick Test Shop: New Versions Come Here First (Phones & Cloud, or the phone's Settings → Shop), and that shop's phones and computers get each new version first. Also a hint taken off the Trade Summary.",
+    "version": "2.67.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.67.1/Elite-4-Lazy-Vendor-Desk-2.67.1.exe",
+    "sha256": "ed0018232fc48d2edaf758232b8ac55c560380431efccec227156d2ea88ae803",
+    "size": 112727474,
+    "notes": "Test versions now go only to Elite 4 Collectibles' own Test Shop (the Test Shop box is gone). Phones & Cloud now says when a sign-in isn't part of the computer's shop any more.",
     "date": "2026-12-20"
   },
   "store": {
-    "version": "2.67.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.67.0/E4C-Back-Room-2.67.0.exe",
-    "sha256": "628827cac800bb524b309da70e5efef3977c0f00013ebf30dae3c922077c40d9",
-    "size": 112664135,
-    "notes": "Test Shop: an owner can tick Test Shop: New Versions Come Here First (Phones & Cloud, or the phone's Settings → Shop), and that shop's phones and computers get each new version first. Also two hints taken off the register and the Trade Summary.",
+    "version": "2.67.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.67.1/E4C-Back-Room-2.67.1.exe",
+    "sha256": "d86649e5615046e2db1f38ac0134e0b3ea82327991a5c4cf94dbc173d6ea5e73",
+    "size": 112669053,
+    "notes": "Test versions now go only to Elite 4 Collectibles' own Test Shop (the Test Shop box is gone). Phones & Cloud now says when a sign-in isn't part of the computer's shop any more.",
     "date": "2026-12-20"
   }
 }
