@@ -52,19 +52,19 @@
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
     ],
     "desktop": {
-      "version": "2.67.2",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.67.2/Elite-4-Lazy-Vendor-Desk-2.67.2.exe",
-      "sha256": "302bf117e85e4553fd2e7b65c0969cc8f449ee2dd8a9f6d07677a66717dbf5e9",
-      "size": 112727270,
-      "notes": "The register's lock shows the right names as soon as the program opens (no more old names until you switch tabs), and the \"Tap your name\" line is gone.",
+      "version": "2.68.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.68.0/Elite-4-Lazy-Vendor-Desk-2.68.0.exe",
+      "sha256": "3315cb4fe0699c093861d8cef67df564a6ea96822e5c711f8cf4abfab99fbbc1",
+      "size": 112737014,
+      "notes": "Inventory Manager → Import: add a whole inventory at once from a filled-in template or a Celerant export, with Undo the Last Import (owners only).",
       "date": "2026-12-20"
     },
     "store": {
-      "version": "2.67.2",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.67.2/E4C-Back-Room-2.67.2.exe",
-      "sha256": "0476896bc778bd165a1a28087b6eaa50e05dc88dc16965e4443943f221f0dbb4",
-      "size": 112666371,
-      "notes": "The register's lock shows the right names as soon as the program opens (no more old names until you switch tabs), and the \"Tap your name\" line is gone.",
+      "version": "2.68.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.68.0/E4C-Back-Room-2.68.0.exe",
+      "sha256": "2cd8584b511a910e0b68efb7e596daa3da0a33641fd6d41e4e86d2ff68d4fdc9",
+      "size": 112678380,
+      "notes": "Inventory Manager → Import: add a whole inventory at once from a filled-in template or a Celerant export, with Undo the Last Import (owners only).",
       "date": "2026-12-20"
     }
   }
