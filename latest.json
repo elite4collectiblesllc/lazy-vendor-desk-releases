@@ -46,5 +46,10 @@
     "size": 112669053,
     "notes": "Test versions now go only to Elite 4 Collectibles' own Test Shop (the Test Shop box is gone). Phones & Cloud now says when a sign-in isn't part of the computer's shop any more.",
     "date": "2026-12-20"
+  },
+  "test": {
+    "shops": [
+      "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
+    ]
   }
 }
