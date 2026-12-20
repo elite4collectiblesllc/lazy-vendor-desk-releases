@@ -32,12 +32,12 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.66.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.66.1/Elite-4-Lazy-Vendor-Desk-2.66.1.exe",
-    "sha256": "9cd1855d71daded4d96c925617331d27f4a6cf363d06454df76d2e2a69832229",
-    "size": 112725975,
-    "notes": "Buy/Sell/Trade: the Incoming list fills its box again on every screen, Sticky Notes and the Trade Summary scroll with the page, and the Sticky Notes box shows just the notes.",
-    "date": "2026-12-18"
+    "version": "2.67.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.67.0/Elite-4-Lazy-Vendor-Desk-2.67.0.exe",
+    "sha256": "9b529d70c09c6c0de0c8bd7c8351777f85375e2556f0d2c6ea8a985b5d1622c0",
+    "size": 112728023,
+    "notes": "Test Shop: an owner can tick Test Shop: New Versions Come Here First (Phones & Cloud, or the phone's Settings → Shop), and that shop's phones and computers get each new version first. Also a hint taken off the Trade Summary.",
+    "date": "2026-12-20"
   },
   "store": {
     "version": "2.67.0",
