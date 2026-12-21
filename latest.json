@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.58.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.58.1/lvd-web-0.58.1.zip",
-      "sha256": "ca96259a5426f08ea2a28be59794c73223aca21d2c439c4c6f37a30e621e27ed",
+      "version": "0.59.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.59.0/lvd-web-0.59.0.zip",
+      "sha256": "38edb28121bf90d1c39f85a123ccda787d4da44bcc86084fbbd6ed1da7e68cac",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Test versions now go only to Elite 4 Collectibles' own Test Shop (the Test Shop box is gone). Phones & Cloud now says when a sign-in isn't part of the computer's shop any more.",
-      "date": "2026-12-20"
+      "notes": "Add a location to the saved list without a transaction: type it in Location Acquired and press + Add to Saved Locations.",
+      "date": "2026-12-21"
     },
     "ios": {
       "version": "0.19.1",
@@ -32,19 +32,19 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.69.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.69.1/Elite-4-Lazy-Vendor-Desk-2.69.1.exe",
-    "sha256": "2fb909708b692d9467fad0bae4352d918dd05a492391d2518b09ce7f3dbec583",
-    "size": 112742541,
-    "notes": "E4C Back Room: the register's lock shows the names in rows of 3.",
+    "version": "2.70.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.70.0/Elite-4-Lazy-Vendor-Desk-2.70.0.exe",
+    "sha256": "d63b120272bb377199d0f23bb817cf2b039c946ed9a451bb3f5ec3703a0e7d8e",
+    "size": 112743579,
+    "notes": "Add a location to the saved list without a transaction: type it in Location Acquired and press + Add to Saved Locations.",
     "date": "2026-12-21"
   },
   "store": {
-    "version": "2.69.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.69.1/E4C-Back-Room-2.69.1.exe",
-    "sha256": "91a245ad164c8bbec4f7ae4478fb49a5975d29263b8208903d014095165cd8b9",
-    "size": 112679668,
-    "notes": "E4C Back Room: the register's lock shows the names in rows of 3.",
+    "version": "2.70.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.70.0/E4C-Back-Room-2.70.0.exe",
+    "sha256": "49d07f922cc8164235f70b2b99348a6acb63946261c9fad7d8d152d0652373ea",
+    "size": 112680967,
+    "notes": "Add a location to the saved list without a transaction: type it in Location Acquired and press + Add to Saved Locations.",
     "date": "2026-12-21"
   },
   "test": {
