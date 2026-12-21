@@ -50,6 +50,33 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "phone": {
+      "web": {
+        "version": "0.59.1",
+        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.59.1/lvd-web-0.59.1.zip",
+        "sha256": "c07b7a615aca962ae13fb1b370b41e9806845af060fa98604b5fd6d0a9cad7c9",
+        "minBuild": 26,
+        "minIosBuild": 0,
+        "notes": "Card reader: a sale comes off the reader's screen when Show the Sale on the Reader is turned off or another reader is picked. Phone: Which Shop? keeps each shop's details inside its box.",
+        "date": "2026-12-21"
+      }
+    },
+    "desktop": {
+      "version": "2.71.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.71.1/Elite-4-Lazy-Vendor-Desk-2.71.1.exe",
+      "sha256": "e600b06af2c1bcde6c6244f4282d6952c327a71b1078ac59c0ff8f920dfce894",
+      "size": 112748828,
+      "notes": "Card reader: a sale comes off the reader's screen when Show the Sale on the Reader is turned off or another reader is picked. Phone: Which Shop? keeps each shop's details inside its box.",
+      "date": "2026-12-21"
+    },
+    "store": {
+      "version": "2.71.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.71.1/E4C-Back-Room-2.71.1.exe",
+      "sha256": "42e1bef146d0e73b0e5c9d22f3099cda8ca5adc0ef96bd86b83db1bd0919b177",
+      "size": 112678535,
+      "notes": "Card reader: a sale comes off the reader's screen when Show the Sale on the Reader is turned off or another reader is picked. Phone: Which Shop? keeps each shop's details inside its box.",
+      "date": "2026-12-21"
+    }
   }
 }
