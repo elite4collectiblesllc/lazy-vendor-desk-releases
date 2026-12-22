@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.59.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.59.0/lvd-web-0.59.0.zip",
-      "sha256": "38edb28121bf90d1c39f85a123ccda787d4da44bcc86084fbbd6ed1da7e68cac",
+      "version": "0.60.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.60.0/lvd-web-0.60.0.zip",
+      "sha256": "00e5eb3add4e8e89dd7c754de5b7d8c2d097281e94180fabc9174655d8268aeb",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Add a location to the saved list without a transaction: type it in Location Acquired and press + Add to Saved Locations.",
-      "date": "2026-12-21"
+      "notes": "Back Room: every column on the Customers tab has a ▾ to sort and filter (Tier too). Phone: when the shop has Back Room owner PINs, adding, naming or removing a sign-in, Sign Out, Change Password and Delete My Account need an owner's PIN. Phone: Which Shop? keeps each shop's details inside its box.",
+      "date": "2026-12-22"
     },
     "ios": {
       "version": "0.19.1",
@@ -32,35 +32,24 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.72.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.72.0/Elite-4-Lazy-Vendor-Desk-2.72.0.exe",
-    "sha256": "d05dac5050b3b3165a2802c8e38f334f577ee683a7593dbfbb6846e619e369b5",
-    "size": 112748417,
-    "notes": "Inventory Manager: opens, scrolls and filters quickly with thousands of items. Card reader: a sale comes off the reader's screen when Show the Sale on the Reader is turned off or another reader is picked.",
+    "version": "2.73.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.73.0/Elite-4-Lazy-Vendor-Desk-2.73.0.exe",
+    "sha256": "e07a2df03fb5464554fd60d6d6fac86e2e7c7cd9f1812d3cb60e5724e36e08ea",
+    "size": 112744298,
+    "notes": "Back Room: every column on the Customers tab has a ▾ to sort and filter (Tier too). Phone: when the shop has Back Room owner PINs, adding, naming or removing a sign-in, Sign Out, Change Password and Delete My Account need an owner's PIN. Phone: Which Shop? keeps each shop's details inside its box.",
     "date": "2026-12-22"
   },
   "store": {
-    "version": "2.72.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.72.0/E4C-Back-Room-2.72.0.exe",
-    "sha256": "cf1bcb2413e21980afdfdab0bbf18c859a76da46827e1ef8992b4acb4267dff2",
-    "size": 112681557,
-    "notes": "Inventory Manager: opens, scrolls and filters quickly with thousands of items. Card reader: a sale comes off the reader's screen when Show the Sale on the Reader is turned off or another reader is picked.",
+    "version": "2.73.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.73.0/E4C-Back-Room-2.73.0.exe",
+    "sha256": "572d88a19595c55c3fcc2c7279c5430ef53e3b5854739d26a71b05aa968c168f",
+    "size": 112683805,
+    "notes": "Back Room: every column on the Customers tab has a ▾ to sort and filter (Tier too). Phone: when the shop has Back Room owner PINs, adding, naming or removing a sign-in, Sign Out, Change Password and Delete My Account need an owner's PIN. Phone: Which Shop? keeps each shop's details inside its box.",
     "date": "2026-12-22"
   },
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ],
-    "phone": {
-      "web": {
-        "version": "0.59.1",
-        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.59.1/lvd-web-0.59.1.zip",
-        "sha256": "c07b7a615aca962ae13fb1b370b41e9806845af060fa98604b5fd6d0a9cad7c9",
-        "minBuild": 26,
-        "minIosBuild": 0,
-        "notes": "Card reader: a sale comes off the reader's screen when Show the Sale on the Reader is turned off or another reader is picked. Phone: Which Shop? keeps each shop's details inside its box.",
-        "date": "2026-12-21"
-      }
-    }
+    ]
   }
 }
