@@ -32,40 +32,24 @@
     "phone": "0.52.0"
   },
   "desktop": {
-    "version": "2.73.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.73.0/Elite-4-Lazy-Vendor-Desk-2.73.0.exe",
-    "sha256": "e07a2df03fb5464554fd60d6d6fac86e2e7c7cd9f1812d3cb60e5724e36e08ea",
-    "size": 112744298,
-    "notes": "Back Room: every column on the Customers tab has a ▾ to sort and filter (Tier too). Phone: when the shop has Back Room owner PINs, adding, naming or removing a sign-in, Sign Out, Change Password and Delete My Account need an owner's PIN. Phone: Which Shop? keeps each shop's details inside its box.",
-    "date": "2026-12-22"
+    "version": "2.73.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.73.1/Elite-4-Lazy-Vendor-Desk-2.73.1.exe",
+    "sha256": "191b46c2f845bd407dcb79245b841ad5d33668f49e22d8ad8848e2c95055de8d",
+    "size": 112746302,
+    "notes": "A register set to use another computer's receipt printer and cash drawer now always sends its receipts, drawer openings and cash records there, even when its program folder was copied from that computer.",
+    "date": "2026-12-23"
   },
   "store": {
-    "version": "2.73.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.73.0/E4C-Back-Room-2.73.0.exe",
-    "sha256": "572d88a19595c55c3fcc2c7279c5430ef53e3b5854739d26a71b05aa968c168f",
-    "size": 112683805,
-    "notes": "Back Room: every column on the Customers tab has a ▾ to sort and filter (Tier too). Phone: when the shop has Back Room owner PINs, adding, naming or removing a sign-in, Sign Out, Change Password and Delete My Account need an owner's PIN. Phone: Which Shop? keeps each shop's details inside its box.",
-    "date": "2026-12-22"
+    "version": "2.73.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.73.1/E4C-Back-Room-2.73.1.exe",
+    "sha256": "391ea25b9abd04696eabfa0ff08b3920e8c0e9ad80186d0f8d0bd0086275879e",
+    "size": 112684534,
+    "notes": "A register set to use another computer's receipt printer and cash drawer now always sends its receipts, drawer openings and cash records there, even when its program folder was copied from that computer.",
+    "date": "2026-12-23"
   },
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ],
-    "desktop": {
-      "version": "2.73.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.73.1/Elite-4-Lazy-Vendor-Desk-2.73.1.exe",
-      "sha256": "191b46c2f845bd407dcb79245b841ad5d33668f49e22d8ad8848e2c95055de8d",
-      "size": 112746302,
-      "notes": "A register set to use another computer's receipt printer and cash drawer now always sends its receipts, drawer openings and cash records there, even when its program folder was copied from that computer.",
-      "date": "2026-12-22"
-    },
-    "store": {
-      "version": "2.73.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.73.1/E4C-Back-Room-2.73.1.exe",
-      "sha256": "391ea25b9abd04696eabfa0ff08b3920e8c0e9ad80186d0f8d0bd0086275879e",
-      "size": 112684534,
-      "notes": "A register set to use another computer's receipt printer and cash drawer now always sends its receipts, drawer openings and cash records there, even when its program folder was copied from that computer.",
-      "date": "2026-12-22"
-    }
+    ]
   }
 }
