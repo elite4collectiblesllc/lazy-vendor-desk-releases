@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.62.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.1/lvd-web-0.62.1.zip",
-      "sha256": "77ac7448826846ab946c13d8a7c7846868209801f2d496863a13b0dee2f27389",
+      "version": "0.62.2",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.2/lvd-web-0.62.2.zip",
+      "sha256": "f10271a3cef8566435ac2dbc3fe703deb827c31a3bc664926651155802bebfd9",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "The item box's buttons are one size and line up under the fields; Mark Sold and Deactivate Item without the dots.",
+      "notes": "Owners can edit or delete typed item notes (the note shows who changed it and when). Back Room stays signed in to the E4C App when it can't reach it for a moment, and tries again by itself. Send Code and Sign In line up. New customers' names are capitalized. Phones & Cloud lists the transactions still to send to the Google Sheet, with Send Now. The Instinct box comes back after signing in again. Copy the Message for Instinct has the full item-change script.",
       "date": "2026-12-24"
     },
     "ios": {
@@ -28,59 +28,28 @@
     }
   },
   "minimum": {
-    "desktop": "2.75.0",
-    "phone": "0.62.0"
+    "desktop": "2.75.2",
+    "phone": "0.62.2"
   },
   "desktop": {
-    "version": "2.75.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.75.1/Elite-4-Lazy-Vendor-Desk-2.75.1.exe",
-    "sha256": "5ed0843836096cb2baf87e3937bfa10f014c6be3a6ac3d2dc47762763fec5440",
-    "size": 112753948,
-    "notes": "Search lists close when you click somewhere else or empty the search box (Process Buy/Sell/Trade and the Register).",
+    "version": "2.75.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.75.2/Elite-4-Lazy-Vendor-Desk-2.75.2.exe",
+    "sha256": "27da64c494fbe039085ad6829e1c25872e3c7911770b9674ccf27fe79c6a46b9",
+    "size": 112759596,
+    "notes": "Owners can edit or delete typed item notes (the note shows who changed it and when). Back Room stays signed in to the E4C App when it can't reach it for a moment, and tries again by itself. Send Code and Sign In line up. New customers' names are capitalized. Phones & Cloud lists the transactions still to send to the Google Sheet, with Send Now. The Instinct box comes back after signing in again. Copy the Message for Instinct has the full item-change script.",
     "date": "2026-12-24"
   },
   "store": {
-    "version": "2.75.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.75.1/E4C-Back-Room-2.75.1.exe",
-    "sha256": "492b6e0d2eabf467ed5906ec9449a1b31904eda046a169f934f64ac66beef53e",
-    "size": 112692873,
-    "notes": "Search lists close when you click somewhere else or empty the search box (Process Buy/Sell/Trade and the Register).",
+    "version": "2.75.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.75.2/E4C-Back-Room-2.75.2.exe",
+    "sha256": "9af358c5655088afd31a6b5ed2a7535aac477146910ab5645038f6fce47ed42b",
+    "size": 112698406,
+    "notes": "Owners can edit or delete typed item notes (the note shows who changed it and when). Back Room stays signed in to the E4C App when it can't reach it for a moment, and tries again by itself. Send Code and Sign In line up. New customers' names are capitalized. Phones & Cloud lists the transactions still to send to the Google Sheet, with Send Now. The Instinct box comes back after signing in again. Copy the Message for Instinct has the full item-change script.",
     "date": "2026-12-24"
   },
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ],
-    "phone": {
-      "web": {
-        "version": "0.62.2",
-        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.2/lvd-web-0.62.2.zip",
-        "sha256": "f10271a3cef8566435ac2dbc3fe703deb827c31a3bc664926651155802bebfd9",
-        "minBuild": 26,
-        "minIosBuild": 0,
-        "notes": "Owners can edit or delete typed item notes (the note shows who changed it and when). Back Room stays signed in to the E4C App when it can't reach it for a moment, and tries again by itself. Send Code and Sign In line up. New customers' names are capitalized. Phones & Cloud lists the transactions still to send to the Google Sheet, with Send Now. The Instinct box comes back after signing in again. Copy the Message for Instinct has the full item-change script.",
-        "date": "2026-12-24"
-      }
-    },
-    "minimum": {
-      "desktop": "2.75.2",
-      "phone": "0.62.2"
-    },
-    "desktop": {
-      "version": "2.75.2",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.75.2/Elite-4-Lazy-Vendor-Desk-2.75.2.exe",
-      "sha256": "27da64c494fbe039085ad6829e1c25872e3c7911770b9674ccf27fe79c6a46b9",
-      "size": 112759596,
-      "notes": "Owners can edit or delete typed item notes (the note shows who changed it and when). Back Room stays signed in to the E4C App when it can't reach it for a moment, and tries again by itself. Send Code and Sign In line up. New customers' names are capitalized. Phones & Cloud lists the transactions still to send to the Google Sheet, with Send Now. The Instinct box comes back after signing in again. Copy the Message for Instinct has the full item-change script.",
-      "date": "2026-12-24"
-    },
-    "store": {
-      "version": "2.75.2",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.75.2/E4C-Back-Room-2.75.2.exe",
-      "sha256": "9af358c5655088afd31a6b5ed2a7535aac477146910ab5645038f6fce47ed42b",
-      "size": 112698406,
-      "notes": "Owners can edit or delete typed item notes (the note shows who changed it and when). Back Room stays signed in to the E4C App when it can't reach it for a moment, and tries again by itself. Send Code and Sign In line up. New customers' names are capitalized. Phones & Cloud lists the transactions still to send to the Google Sheet, with Send Now. The Instinct box comes back after signing in again. Copy the Message for Instinct has the full item-change script.",
-      "date": "2026-12-24"
-    }
+    ]
   }
 }
