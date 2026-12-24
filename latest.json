@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.61.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.61.1/lvd-web-0.61.1.zip",
-      "sha256": "41fe080a7ec6df50ed24006e02bfbdb955e719cdafef4ff441af439a6c650083",
+      "version": "0.62.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.1/lvd-web-0.62.1.zip",
+      "sha256": "77ac7448826846ab946c13d8a7c7846868209801f2d496863a13b0dee2f27389",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Boxes on the phone stay clear of an iPhone's clock and home bar; a tall one scrolls inside.",
+      "notes": "The item box's buttons are one size and line up under the fields; Mark Sold and Deactivate Item without the dots.",
       "date": "2026-12-24"
     },
     "ios": {
@@ -28,59 +28,28 @@
     }
   },
   "minimum": {
-    "desktop": "2.74.0",
-    "phone": "0.61.0"
+    "desktop": "2.75.0",
+    "phone": "0.62.0"
   },
   "desktop": {
-    "version": "2.74.2",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.74.2/Elite-4-Lazy-Vendor-Desk-2.74.2.exe",
-    "sha256": "bf9c3ae3f89abf2785a31f17f415a6f7b63406041234b1e28ee012f0ce6cf182",
-    "size": 112749512,
-    "notes": "The all-in price on a trade: with a trade on the register, Discount's Pays with Tax (or Pays Before Tax) sets what the customer pays for everything, the trade and any items added, even below the trade's amount. The difference shows as Discounts.",
+    "version": "2.75.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.75.1/Elite-4-Lazy-Vendor-Desk-2.75.1.exe",
+    "sha256": "5ed0843836096cb2baf87e3937bfa10f014c6be3a6ac3d2dc47762763fec5440",
+    "size": 112753948,
+    "notes": "Search lists close when you click somewhere else or empty the search box (Process Buy/Sell/Trade and the Register).",
     "date": "2026-12-24"
   },
   "store": {
-    "version": "2.74.2",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.74.2/E4C-Back-Room-2.74.2.exe",
-    "sha256": "def65266ee09f2277c62a222f10b8ee9166f832876e7acae5797e8d22bdeab29",
-    "size": 112686331,
-    "notes": "The all-in price on a trade: with a trade on the register, Discount's Pays with Tax (or Pays Before Tax) sets what the customer pays for everything, the trade and any items added, even below the trade's amount. The difference shows as Discounts.",
+    "version": "2.75.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.75.1/E4C-Back-Room-2.75.1.exe",
+    "sha256": "492b6e0d2eabf467ed5906ec9449a1b31904eda046a169f934f64ac66beef53e",
+    "size": 112692873,
+    "notes": "Search lists close when you click somewhere else or empty the search box (Process Buy/Sell/Trade and the Register).",
     "date": "2026-12-24"
   },
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ],
-    "phone": {
-      "web": {
-        "version": "0.62.1",
-        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.1/lvd-web-0.62.1.zip",
-        "sha256": "77ac7448826846ab946c13d8a7c7846868209801f2d496863a13b0dee2f27389",
-        "minBuild": 26,
-        "minIosBuild": 0,
-        "notes": "The item box's buttons are one size and line up under the fields; Mark Sold and Deactivate Item without the dots.",
-        "date": "2026-12-24"
-      }
-    },
-    "minimum": {
-      "desktop": "2.75.0",
-      "phone": "0.62.0"
-    },
-    "desktop": {
-      "version": "2.75.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.75.1/Elite-4-Lazy-Vendor-Desk-2.75.1.exe",
-      "sha256": "5ed0843836096cb2baf87e3937bfa10f014c6be3a6ac3d2dc47762763fec5440",
-      "size": 112753948,
-      "notes": "Search lists close when you click somewhere else or empty the search box (Process Buy/Sell/Trade and the Register).",
-      "date": "2026-12-24"
-    },
-    "store": {
-      "version": "2.75.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.75.1/E4C-Back-Room-2.75.1.exe",
-      "sha256": "492b6e0d2eabf467ed5906ec9449a1b31904eda046a169f934f64ac66beef53e",
-      "size": 112692873,
-      "notes": "Search lists close when you click somewhere else or empty the search box (Process Buy/Sell/Trade and the Register).",
-      "date": "2026-12-24"
-    }
+    ]
   }
 }
