@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.61.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.61.0/lvd-web-0.61.0.zip",
-      "sha256": "3d90c58afe33921866ac91c391f4cc6aa9dc31e12ee2d36f436b875ee8ba5d21",
+      "version": "0.61.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.61.1/lvd-web-0.61.1.zip",
+      "sha256": "41fe080a7ec6df50ed24006e02bfbdb955e719cdafef4ff441af439a6c650083",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Next Product ID (Back Room's Settings → Shop) takes any number, and new items always skip numbers an item already has, so no two items share a Product ID. Product IDs typed in or imported, like barcodes, no longer move where new ones start.",
-      "date": "2026-12-23"
+      "notes": "Boxes on the phone stay clear of an iPhone's clock and home bar; a tall one scrolls inside.",
+      "date": "2026-12-24"
     },
     "ios": {
       "version": "0.19.1",
