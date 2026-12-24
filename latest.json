@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.62.2",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.2/lvd-web-0.62.2.zip",
-      "sha256": "f10271a3cef8566435ac2dbc3fe703deb827c31a3bc664926651155802bebfd9",
+      "version": "0.62.3",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.3/lvd-web-0.62.3.zip",
+      "sha256": "948e3057f161e95916486471cd3eb5a15701141295bf8c810c5e4e1672fddb92",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Owners can edit or delete typed item notes (the note shows who changed it and when). Back Room stays signed in to the E4C App when it can't reach it for a moment, and tries again by itself. Send Code and Sign In line up. New customers' names are capitalized. Phones & Cloud lists the transactions still to send to the Google Sheet, with Send Now. The Instinct box comes back after signing in again. Copy the Message for Instinct has the full item-change script.",
+      "notes": "Pay one sale with several cards: in Split Payment, Card takes an amount, and each card pays its part on the reader. Transactions stuck as still to send to the Google Sheet now clear: a computer or phone whose copy is behind the cloud's takes the cloud's. Every computer now sends to the shop's Google Sheet, Back Room's too.",
       "date": "2026-12-24"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.62.2"
   },
   "desktop": {
-    "version": "2.75.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.75.3/Elite-4-Lazy-Vendor-Desk-2.75.3.exe",
-    "sha256": "066f5f6b64e6e16043769e44e148b4fc6aaaf8ce77e81db41428ef7eee2d17b1",
-    "size": 112762400,
-    "notes": "Asks whether to print the customer's receipt (Print Receipt or No Receipt); Settings → Receipt → Customer Receipt switches it back to Print Every Time. Phones & Cloud says why each transaction is still waiting for the Google Sheet. Delete This Note? now comes up in front of the Notes box.",
+    "version": "2.76.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.76.0/Elite-4-Lazy-Vendor-Desk-2.76.0.exe",
+    "sha256": "e15895abf526e250f00af485924b551463c1827f429e1ccb9effbbeedafc5372",
+    "size": 112764177,
+    "notes": "Pay one sale with several cards: in Split Payment, Card takes an amount, and each card pays its part on the reader. Transactions stuck as still to send to the Google Sheet now clear: a computer or phone whose copy is behind the cloud's takes the cloud's. Every computer now sends to the shop's Google Sheet, Back Room's too.",
     "date": "2026-12-24"
   },
   "store": {
-    "version": "2.75.3",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.75.3/E4C-Back-Room-2.75.3.exe",
-    "sha256": "bf32e4c19911dfdc799457ec6fc2998fd678b250e835f98cdff043328c7395cc",
-    "size": 112697349,
-    "notes": "Asks whether to print the customer's receipt (Print Receipt or No Receipt); Settings → Receipt → Customer Receipt switches it back to Print Every Time. Phones & Cloud says why each transaction is still waiting for the Google Sheet. Delete This Note? now comes up in front of the Notes box.",
+    "version": "2.76.0",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.76.0/E4C-Back-Room-2.76.0.exe",
+    "sha256": "f612c65c4df402ed57bfb80238c14035fcb2149cfa352f7960c4d57a88357e18",
+    "size": 112700905,
+    "notes": "Pay one sale with several cards: in Split Payment, Card takes an amount, and each card pays its part on the reader. Transactions stuck as still to send to the Google Sheet now clear: a computer or phone whose copy is behind the cloud's takes the cloud's. Every computer now sends to the shop's Google Sheet, Back Room's too.",
     "date": "2026-12-24"
   },
   "test": {
