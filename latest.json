@@ -53,12 +53,12 @@
     ],
     "phone": {
       "web": {
-        "version": "0.62.0",
-        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.0/lvd-web-0.62.0.zip",
-        "sha256": "fa1c9e0d47e8643dd262157ec72bebaf40e410a3ebe616fac8be65a13d7da09e",
+        "version": "0.62.1",
+        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.1/lvd-web-0.62.1.zip",
+        "sha256": "77ac7448826846ab946c13d8a7c7846868209801f2d496863a13b0dee2f27389",
         "minBuild": 26,
         "minIosBuild": 0,
-        "notes": "Each item's Notes: every note and every change to Description 1 or 2, Condition/Grade, Market Value, Price Paid, Date Acq or Location Acq is a line with the date, time and who. Notes button on every row of the Inventory Manager; Notes under the phone's item box. Settings → Instinct: Instinct Can Change Items.",
+        "notes": "The item box's buttons are one size and line up under the fields; Mark Sold and Deactivate Item without the dots.",
         "date": "2026-12-24"
       }
     },
