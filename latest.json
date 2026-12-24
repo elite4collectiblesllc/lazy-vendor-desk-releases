@@ -32,19 +32,19 @@
     "phone": "0.61.0"
   },
   "desktop": {
-    "version": "2.74.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.74.1/Elite-4-Lazy-Vendor-Desk-2.74.1.exe",
-    "sha256": "07f80df695de2f8c8f30c6e5273f988d4bd0b284689938dc5b8c807035ca95ee",
-    "size": 112749973,
-    "notes": "Discount with a trade on the register: Pays Before Tax and Pays with Tax are what the customer pays for everything. The trade stays as agreed and the difference comes off the items added at the register.",
+    "version": "2.74.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.74.2/Elite-4-Lazy-Vendor-Desk-2.74.2.exe",
+    "sha256": "bf9c3ae3f89abf2785a31f17f415a6f7b63406041234b1e28ee012f0ce6cf182",
+    "size": 112749512,
+    "notes": "The all-in price on a trade: with a trade on the register, Discount's Pays with Tax (or Pays Before Tax) sets what the customer pays for everything, the trade and any items added, even below the trade's amount. The difference shows as Discounts.",
     "date": "2026-12-24"
   },
   "store": {
-    "version": "2.74.1",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.74.1/E4C-Back-Room-2.74.1.exe",
-    "sha256": "a6f01469f78cce4070b9806226eb309b9ce12367e7ca7626e7d87b6ce688e522",
-    "size": 112693165,
-    "notes": "Discount with a trade on the register: Pays Before Tax and Pays with Tax are what the customer pays for everything. The trade stays as agreed and the difference comes off the items added at the register.",
+    "version": "2.74.2",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.74.2/E4C-Back-Room-2.74.2.exe",
+    "sha256": "def65266ee09f2277c62a222f10b8ee9166f832876e7acae5797e8d22bdeab29",
+    "size": 112686331,
+    "notes": "The all-in price on a trade: with a trade on the register, Discount's Pays with Tax (or Pays Before Tax) sets what the customer pays for everything, the trade and any items added, even below the trade's amount. The difference shows as Discounts.",
     "date": "2026-12-24"
   },
   "test": {
