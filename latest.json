@@ -32,20 +32,20 @@
     "phone": "0.61.0"
   },
   "desktop": {
-    "version": "2.74.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.74.0/Elite-4-Lazy-Vendor-Desk-2.74.0.exe",
-    "sha256": "9eb1c00b5457d4c29043515b3e1cae690b4e97b69deab10a54b240601b2e751b",
-    "size": 112746766,
-    "notes": "Next Product ID (Back Room's Settings → Shop) takes any number, and new items always skip numbers an item already has, so no two items share a Product ID. Product IDs typed in or imported, like barcodes, no longer move where new ones start.",
-    "date": "2026-12-23"
+    "version": "2.74.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.74.1/Elite-4-Lazy-Vendor-Desk-2.74.1.exe",
+    "sha256": "07f80df695de2f8c8f30c6e5273f988d4bd0b284689938dc5b8c807035ca95ee",
+    "size": 112749973,
+    "notes": "Discount with a trade on the register: Pays Before Tax and Pays with Tax are what the customer pays for everything. The trade stays as agreed and the difference comes off the items added at the register.",
+    "date": "2026-12-24"
   },
   "store": {
-    "version": "2.74.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.74.0/E4C-Back-Room-2.74.0.exe",
-    "sha256": "d19faa71722b345aa754a14f9349f7a1160249343adc2b83713a8ce3c4b5dd07",
-    "size": 112688331,
-    "notes": "Next Product ID (Back Room's Settings → Shop) takes any number, and new items always skip numbers an item already has, so no two items share a Product ID. Product IDs typed in or imported, like barcodes, no longer move where new ones start.",
-    "date": "2026-12-23"
+    "version": "2.74.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.74.1/E4C-Back-Room-2.74.1.exe",
+    "sha256": "a6f01469f78cce4070b9806226eb309b9ce12367e7ca7626e7d87b6ce688e522",
+    "size": 112693165,
+    "notes": "Discount with a trade on the register: Pays Before Tax and Pays with Tax are what the customer pays for everything. The trade stays as agreed and the difference comes off the items added at the register.",
+    "date": "2026-12-24"
   },
   "test": {
     "shops": [
