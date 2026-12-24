@@ -50,6 +50,37 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "phone": {
+      "web": {
+        "version": "0.62.0",
+        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.0/lvd-web-0.62.0.zip",
+        "sha256": "fa1c9e0d47e8643dd262157ec72bebaf40e410a3ebe616fac8be65a13d7da09e",
+        "minBuild": 26,
+        "minIosBuild": 0,
+        "notes": "Each item's Notes: every note and every change to Description 1 or 2, Condition/Grade, Market Value, Price Paid, Date Acq or Location Acq is a line with the date, time and who. Notes button on every row of the Inventory Manager; Notes under the phone's item box. Settings → Instinct: Instinct Can Change Items.",
+        "date": "2026-12-24"
+      }
+    },
+    "minimum": {
+      "desktop": "2.75.0",
+      "phone": "0.62.0"
+    },
+    "desktop": {
+      "version": "2.75.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.75.0/Elite-4-Lazy-Vendor-Desk-2.75.0.exe",
+      "sha256": "d0db9e141d1f73c827278d79325097a3693767b3d500b79ca81001dd23843efe",
+      "size": 112755966,
+      "notes": "Each item's Notes: every note and every change to Description 1 or 2, Condition/Grade, Market Value, Price Paid, Date Acq or Location Acq is a line with the date, time and who. Notes button on every row of the Inventory Manager; Notes under the phone's item box. Settings → Instinct: Instinct Can Change Items.",
+      "date": "2026-12-24"
+    },
+    "store": {
+      "version": "2.75.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.75.0/E4C-Back-Room-2.75.0.exe",
+      "sha256": "5b1301bdf3a212577be06ad79276fb6ef5beef1e7e4e42b6cdb859bbf0c51003",
+      "size": 112689228,
+      "notes": "Each item's Notes: every note and every change to Description 1 or 2, Condition/Grade, Market Value, Price Paid, Date Acq or Location Acq is a line with the date, time and who. Notes button on every row of the Inventory Manager; Notes under the phone's item box. Settings → Instinct: Instinct Can Change Items.",
+      "date": "2026-12-24"
+    }
   }
 }
