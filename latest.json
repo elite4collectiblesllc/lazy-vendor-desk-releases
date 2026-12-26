@@ -50,6 +50,22 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "desktop": {
+      "version": "2.78.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.78.0/Elite-4-Lazy-Vendor-Desk-2.78.0.exe",
+      "sha256": "780e0ee98c8214b728a75412bd6c6613f76ffedf07fef304cc597b90c972a331",
+      "size": 112765825,
+      "notes": "Print Receipt: in Transaction History, print a register sale's, trade's, refund's or trade return's receipt again, marked Copy.",
+      "date": "2026-12-26"
+    },
+    "store": {
+      "version": "2.78.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.78.0/E4C-Back-Room-2.78.0.exe",
+      "sha256": "d03d9afe90d0c5d7d0986789f690fd24a493f1cf85249879335830242e476e76",
+      "size": 112707794,
+      "notes": "Print Receipt: in Transaction History, print a register sale's, trade's, refund's or trade return's receipt again, marked Copy.",
+      "date": "2026-12-26"
+    }
   }
 }
