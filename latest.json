@@ -50,6 +50,22 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "desktop": {
+      "version": "2.77.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.77.0/Elite-4-Lazy-Vendor-Desk-2.77.0.exe",
+      "sha256": "41fbe96402ddaf4078808f2c124d7827b898bfc6ce0c3c6e64682d199e575521",
+      "size": 112766677,
+      "notes": "Add Customer: in Transaction History, put a finished sale, trade or buy on a customer's E4C account afterwards (a manager's OK). What they paid counts toward their tier on the day of the sale.",
+      "date": "2026-12-26"
+    },
+    "store": {
+      "version": "2.77.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.77.0/E4C-Back-Room-2.77.0.exe",
+      "sha256": "46e88bad4a4b9b5cdd6e5733706341f67d3922e9747fe37bd080e119fd9345f7",
+      "size": 112705090,
+      "notes": "Add Customer: in Transaction History, put a finished sale, trade or buy on a customer's E4C account afterwards (a manager's OK). What they paid counts toward their tier on the day of the sale.",
+      "date": "2026-12-26"
+    }
   }
 }
