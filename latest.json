@@ -50,6 +50,22 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "desktop": {
+      "version": "2.81.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.81.0/Elite-4-Lazy-Vendor-Desk-2.81.0.exe",
+      "sha256": "2dc4e519746758ba6ba63e47fd8f08a98afa27b0b322f02408f7bc161bb35f6b",
+      "size": 112771551,
+      "notes": "Process Buy/Sell/Trade: a Transaction Date above Location Acquired. It starts at today, or at the day a Sticky Note was made when you open one, so a deal finished later is saved on its own day. Type or pick another day (never after today); Today puts it back.",
+      "date": "2026-12-30"
+    },
+    "store": {
+      "version": "2.81.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.81.0/E4C-Back-Room-2.81.0.exe",
+      "sha256": "966399dea4d1356b4bb5e67396ff783762b20f41f6742ea5ab174cf1894fbb9e",
+      "size": 112711968,
+      "notes": "Process Buy/Sell/Trade: a Transaction Date above Location Acquired. It starts at today, or at the day a Sticky Note was made when you open one, so a deal finished later is saved on its own day. Type or pick another day (never after today); Today puts it back.",
+      "date": "2026-12-30"
+    }
   }
 }
