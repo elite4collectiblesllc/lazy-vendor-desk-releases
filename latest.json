@@ -11,13 +11,13 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.62.3",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.62.3/lvd-web-0.62.3.zip",
-      "sha256": "948e3057f161e95916486471cd3eb5a15701141295bf8c810c5e4e1672fddb92",
+      "version": "0.63.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.63.0/lvd-web-0.63.0.zip",
+      "sha256": "54f984d34d4dcbb9014a7aac62509f3f36c1b712734123f4e7c3664b35bd70a6",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Pay one sale with several cards: in Split Payment, Card takes an amount, and each card pays its part on the reader. Transactions stuck as still to send to the Google Sheet now clear: a computer or phone whose copy is behind the cloud's takes the cloud's. Every computer now sends to the shop's Google Sheet, Back Room's too.",
-      "date": "2026-12-24"
+      "notes": "Inventory Manager: a search box (Product ID, descriptions, Condition/Grade/Sealed, cert, location or date; every word, any order, like \"Charizard NM\"), one Show menu instead of the Show buttons, and Merge Items, Deactivate and Print Label(s) in the black bar. Condition/Grade/Sealed is always saved in capitals (nm becomes NM, Sealed becomes SEALED), and the headers read Description 2 (Product Set, Supplies) and Condition/Grade/Sealed.",
+      "date": "2026-12-30"
     },
     "ios": {
       "version": "0.19.1",
@@ -32,51 +32,24 @@
     "phone": "0.62.2"
   },
   "desktop": {
-    "version": "2.78.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.78.0/Elite-4-Lazy-Vendor-Desk-2.78.0.exe",
-    "sha256": "780e0ee98c8214b728a75412bd6c6613f76ffedf07fef304cc597b90c972a331",
-    "size": 112765825,
-    "notes": "Print Receipt: in Transaction History, print a register sale's, trade's, refund's or trade return's receipt again, marked Copy.",
-    "date": "2026-12-26"
+    "version": "2.80.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.80.1/Elite-4-Lazy-Vendor-Desk-2.80.1.exe",
+    "sha256": "dffceddf9a4bf76878ebad1c97f1ae71f6c125133f820e2e5943ea7b292fb66d",
+    "size": 112767475,
+    "notes": "Inventory Manager: Print Label(s) asks how many labels of each checked item. Each starts at 1; type a bigger number where you need more (0 skips the item), then press Enter or Print. Also everything in 2.79.0: the search box, the Show menu, and Condition/Grade/Sealed in capitals.",
+    "date": "2026-12-30"
   },
   "store": {
-    "version": "2.78.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.78.0/E4C-Back-Room-2.78.0.exe",
-    "sha256": "d03d9afe90d0c5d7d0986789f690fd24a493f1cf85249879335830242e476e76",
-    "size": 112707794,
-    "notes": "Print Receipt: in Transaction History, print a register sale's, trade's, refund's or trade return's receipt again, marked Copy.",
-    "date": "2026-12-26"
+    "version": "2.80.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.80.1/E4C-Back-Room-2.80.1.exe",
+    "sha256": "08c897a82defadf297ef33db836a0def114c2fecddbc1a87483f39aca68a3209",
+    "size": 112709022,
+    "notes": "Inventory Manager: Print Label(s) asks how many labels of each checked item. Each starts at 1; type a bigger number where you need more (0 skips the item), then press Enter or Print. Also everything in 2.79.0: the search box, the Show menu, and Condition/Grade/Sealed in capitals.",
+    "date": "2026-12-30"
   },
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ],
-    "phone": {
-      "web": {
-        "version": "0.63.0",
-        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.63.0/lvd-web-0.63.0.zip",
-        "sha256": "54f984d34d4dcbb9014a7aac62509f3f36c1b712734123f4e7c3664b35bd70a6",
-        "minBuild": 26,
-        "minIosBuild": 0,
-        "notes": "Inventory Manager: a search box (Product ID, descriptions, Condition/Grade/Sealed, cert, location or date; every word, any order, like \"Charizard NM\"), one Show menu instead of the Show buttons, and Merge Items, Deactivate and Print Label(s) in the black bar. Condition/Grade/Sealed is always saved in capitals (nm becomes NM, Sealed becomes SEALED), and the headers read Description 2 (Product Set, Supplies) and Condition/Grade/Sealed.",
-        "date": "2026-12-30"
-      }
-    },
-    "desktop": {
-      "version": "2.80.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.80.1/Elite-4-Lazy-Vendor-Desk-2.80.1.exe",
-      "sha256": "dffceddf9a4bf76878ebad1c97f1ae71f6c125133f820e2e5943ea7b292fb66d",
-      "size": 112767475,
-      "notes": "Inventory Manager: Print Label(s) asks how many labels of each checked item. Each starts at 1; type a bigger number where you need more (0 skips the item), then press Enter or Print. Also everything in 2.79.0: the search box, the Show menu, and Condition/Grade/Sealed in capitals.",
-      "date": "2026-12-30"
-    },
-    "store": {
-      "version": "2.80.1",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.80.1/E4C-Back-Room-2.80.1.exe",
-      "sha256": "08c897a82defadf297ef33db836a0def114c2fecddbc1a87483f39aca68a3209",
-      "size": 112709022,
-      "notes": "Inventory Manager: Print Label(s) asks how many labels of each checked item. Each starts at 1; type a bigger number where you need more (0 skips the item), then press Enter or Print. Also everything in 2.79.0: the search box, the Show menu, and Condition/Grade/Sealed in capitals.",
-      "date": "2026-12-30"
-    }
+    ]
   }
 }
