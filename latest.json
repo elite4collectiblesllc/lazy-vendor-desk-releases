@@ -63,19 +63,19 @@
       }
     },
     "desktop": {
-      "version": "2.79.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.79.0/Elite-4-Lazy-Vendor-Desk-2.79.0.exe",
-      "sha256": "30ef02a3796c57ddb818615991a1d92c28591f2a310b9610675bcf0cc57bc6a2",
-      "size": 112777515,
-      "notes": "Inventory Manager: a search box (Product ID, descriptions, Condition/Grade/Sealed, cert, location or date; every word, any order, like \"Charizard NM\"), one Show menu instead of the Show buttons, and Merge Items, Deactivate and Print Label(s) in the black bar. Condition/Grade/Sealed is always saved in capitals (nm becomes NM, Sealed becomes SEALED), and the headers read Description 2 (Product Set, Supplies) and Condition/Grade/Sealed.",
+      "version": "2.80.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.80.0/Elite-4-Lazy-Vendor-Desk-2.80.0.exe",
+      "sha256": "e571fc46b0c9cb7fe655e2a682adb4eb40fe565fcfeeb1e8876f4ff025afc9f1",
+      "size": 112769356,
+      "notes": "Inventory Manager: Print Label(s) asks how many labels of each checked item. Each starts at its Qty; type a number over it (0 skips the item), then press Enter or Print. Also everything in 2.79.0: the search box, the Show menu, and Condition/Grade/Sealed in capitals.",
       "date": "2026-12-30"
     },
     "store": {
-      "version": "2.79.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.79.0/E4C-Back-Room-2.79.0.exe",
-      "sha256": "907e9574841a4e1328b0299410609b21b51e9b985c38b16e0d93de6baf92933f",
-      "size": 112708849,
-      "notes": "Inventory Manager: a search box (Product ID, descriptions, Condition/Grade/Sealed, cert, location or date; every word, any order, like \"Charizard NM\"), one Show menu instead of the Show buttons, and Merge Items, Deactivate and Print Label(s) in the black bar. Condition/Grade/Sealed is always saved in capitals (nm becomes NM, Sealed becomes SEALED), and the headers read Description 2 (Product Set, Supplies) and Condition/Grade/Sealed.",
+      "version": "2.80.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.80.0/E4C-Back-Room-2.80.0.exe",
+      "sha256": "531ff8b8538a2bed93a165890a3afc90dfce2edd6238aa0935dfa701827b007f",
+      "size": 112705539,
+      "notes": "Inventory Manager: Print Label(s) asks how many labels of each checked item. Each starts at its Qty; type a number over it (0 skips the item), then press Enter or Print. Also everything in 2.79.0: the search box, the Show menu, and Condition/Grade/Sealed in capitals.",
       "date": "2026-12-30"
     }
   }
