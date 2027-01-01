@@ -52,19 +52,19 @@
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
     ],
     "desktop": {
-      "version": "2.82.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.82.0/Elite-4-Lazy-Vendor-Desk-2.82.0.exe",
-      "sha256": "7448d8750dfcebd021fd25ab769d915316fea1829a34d891633c90dd811bdfc2",
-      "size": 112774656,
-      "notes": "Settings sections close by their title bars (Open All / Close All). The register asks for the customer before Cash, Card, E-Trans or Split Payment when none is added (Walk-In goes on). Park Transaction parks trades from Buy/Sell/Trade too. The Inventory Manager's and Deckbox's bars and column headers stay in view while the list scrolls.",
+      "version": "2.82.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.82.1/Elite-4-Lazy-Vendor-Desk-2.82.1.exe",
+      "sha256": "27e79199bc93fabf3f5f5e8b64a03fcf53bb140c7c8d1188dd990b23a575ec0f",
+      "size": 112774058,
+      "notes": "The Settings sections in a new order: Booster Packs, Register Screen and Quick Items, Card Reader, Receipt, Employees and E4C App come first.",
       "date": "2027-01-01"
     },
     "store": {
-      "version": "2.82.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.82.0/E4C-Back-Room-2.82.0.exe",
-      "sha256": "2a17cf776a15c809f09b416319ae5431e95017735f129f0cc986251076b2e2c6",
-      "size": 112714103,
-      "notes": "Settings sections close by their title bars (Open All / Close All). The register asks for the customer before Cash, Card, E-Trans or Split Payment when none is added (Walk-In goes on). Park Transaction parks trades from Buy/Sell/Trade too. The Inventory Manager's and Deckbox's bars and column headers stay in view while the list scrolls.",
+      "version": "2.82.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.82.1/E4C-Back-Room-2.82.1.exe",
+      "sha256": "786330da5e6b88c8b6065be60005083307cb7f3b51654e67fd1b47abd860ac9a",
+      "size": 112712019,
+      "notes": "The Settings sections in a new order: Booster Packs, Register Screen and Quick Items, Card Reader, Receipt, Employees and E4C App come first.",
       "date": "2027-01-01"
     }
   }
