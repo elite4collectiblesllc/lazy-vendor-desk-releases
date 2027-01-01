@@ -50,6 +50,33 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "phone": {
+      "web": {
+        "version": "0.64.0",
+        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.64.0/lvd-web-0.64.0.zip",
+        "sha256": "957555ae98ba322ebf8d17830c1a4eb43497334895838b28830908f1de34262a",
+        "minBuild": 26,
+        "minIosBuild": 0,
+        "notes": "Deckbox: every deck has Rename, Main too. The new name shows on every phone and computer.",
+        "date": "2027-01-01"
+      }
+    },
+    "desktop": {
+      "version": "2.83.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.83.0/Elite-4-Lazy-Vendor-Desk-2.83.0.exe",
+      "sha256": "72cefe081ada11d83796765f9a531838d30dd15a1f6536a9841dde5a90200022",
+      "size": 112774863,
+      "notes": "Deckbox: every deck has Rename, Main too. The new name shows on every phone and computer.",
+      "date": "2027-01-01"
+    },
+    "store": {
+      "version": "2.83.0",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.83.0/E4C-Back-Room-2.83.0.exe",
+      "sha256": "18b3b818f674d3ca77ac5b598ff49a66a230b8280f813ea004abdc19cf8e5440",
+      "size": 112716728,
+      "notes": "Deckbox: every deck has Rename, Main too. The new name shows on every phone and computer.",
+      "date": "2027-01-01"
+    }
   }
 }
