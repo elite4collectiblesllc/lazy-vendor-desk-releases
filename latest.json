@@ -11,12 +11,12 @@
       "reinstallBelow": 63
     },
     "web": {
-      "version": "0.65.0",
-      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.65.0/lvd-web-0.65.0.zip",
-      "sha256": "c17b36acbd317c949bc62a8c09c17011cbbaf0efacc11126bf31a3934bfd74df",
+      "version": "0.65.1",
+      "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.65.1/lvd-web-0.65.1.zip",
+      "sha256": "5cc6ffe49464465aefd60f33455168d5360720422746e9dc0463f1e9a7ea563f",
       "minBuild": 26,
       "minIosBuild": 0,
-      "notes": "Deckbox: every deck has Duplicate, Main too. The copy has every item with its Comp and Label Qty.",
+      "notes": "Deckbox: the Save Deck button now reads Save/Show Decks.",
       "date": "2027-01-01"
     },
     "ios": {
@@ -32,19 +32,19 @@
     "phone": "0.62.2"
   },
   "desktop": {
-    "version": "2.84.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.84.0/Elite-4-Lazy-Vendor-Desk-2.84.0.exe",
-    "sha256": "8cd687fb236b43a95300643b90a89129a39d0cdb0ddfedf6366101ae74bea530",
-    "size": 112779790,
-    "notes": "Deckbox: every deck has Duplicate, Main too. The copy has every item with its Comp and Label Qty.",
+    "version": "2.84.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/desktop-v2.84.1/Elite-4-Lazy-Vendor-Desk-2.84.1.exe",
+    "sha256": "1f4be5da0fec2cbf2dfaf8aa58d3c38cf986a0d93152edede411ff84edefa05d",
+    "size": 112779782,
+    "notes": "Deckbox: the Save Deck button now reads Save/Show Decks.",
     "date": "2027-01-01"
   },
   "store": {
-    "version": "2.84.0",
-    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.84.0/E4C-Back-Room-2.84.0.exe",
-    "sha256": "05f58b92adf5da875bafaaf164cef2666287e88715ce74757bd18290f1c0a503",
-    "size": 112715110,
-    "notes": "Deckbox: every deck has Duplicate, Main too. The copy has every item with its Comp and Label Qty.",
+    "version": "2.84.1",
+    "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/store-v2.84.1/E4C-Back-Room-2.84.1.exe",
+    "sha256": "d46161ff24d8f20523a50632e85067be6872df3d4d4f822372b6c36eb7d8b0dd",
+    "size": 112714854,
+    "notes": "Deckbox: the Save Deck button now reads Save/Show Decks.",
     "date": "2027-01-01"
   },
   "test": {
