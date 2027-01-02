@@ -50,6 +50,17 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "phone": {
+      "web": {
+        "version": "0.66.1",
+        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.66.1/lvd-web-0.66.1.zip",
+        "sha256": "3bfc495cded333345f2b179f3743bfec192fa9307ff3bca59651737695dc6f0c",
+        "minBuild": 26,
+        "minIosBuild": 0,
+        "notes": "The Deckbox's Decks list on a phone: a deck's name and who saved it no longer run under Rename and Duplicate; the buttons go under the name.",
+        "date": "2027-01-02"
+      }
+    }
   }
 }
