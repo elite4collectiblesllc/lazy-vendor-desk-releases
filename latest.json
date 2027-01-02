@@ -50,6 +50,17 @@
   "test": {
     "shops": [
       "cde22725f7551e0dd08dff34f98ead801b537dab3df2ccd4cf44f75ecf00043e"
-    ]
+    ],
+    "phone": {
+      "web": {
+        "version": "0.66.2",
+        "url": "https://github.com/elite4collectiblesllc/lazy-vendor-desk-releases/releases/download/phone-v0.66.2/lvd-web-0.66.2.zip",
+        "sha256": "9b199f79c55ab783d15a61d593c4eda4c6fdfda324e703ce5aa6aa9faacbe0c5",
+        "minBuild": 26,
+        "minIosBuild": 0,
+        "notes": "Phones: the Sticky Notes card starts closed. Tap Show or the bar to see the notes; it closes again when Buy/Sell/Trade comes up and after a note is opened.",
+        "date": "2027-01-02"
+      }
+    }
   }
 }
